@@ -1,0 +1,148 @@
+{
+ "engine": "Gemini gemini (cached) / Charon (per scene)",
+ "duration": 49,
+ "frames": 1470,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "bounds": [
+  0.0,
+  7.5135,
+  14.926833333333331,
+  21.954458333333335,
+  28.586166666666667,
+  38.67870833333334,
+  44.85904166666667
+ ],
+ "timeline": [
+  [
+   {
+    "show": "Delapan ratus tahun lalu, seorang ilmuwan Muslim sudah membuat mesin yang bergerak *sendiri*.",
+    "start": 0.6,
+    "end": 6.7135,
+    "phr": [
+     [
+      0.6,
+      2.32
+     ],
+     [
+      2.6,
+      6.7135
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Namanya *Al-Jazari*, insinyur istana di kota Diyarbakir, abad ke-12.",
+    "start": 7.8134999999999994,
+    "end": 14.126833333333332,
+    "phr": [
+     [
+      7.8134999999999994,
+      9.4335
+     ],
+     [
+      9.9535,
+      12.4535
+     ],
+     [
+      12.8735,
+      14.126833333333332
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Tahun 1206, ia menulis *kitab* berisi sekitar 50 mesin cerdik.",
+    "start": 15.226833333333332,
+    "end": 21.034458333333333,
+    "phr": [
+     [
+      15.226833333333332,
+      16.506833333333333
+     ],
+     [
+      16.606833333333334,
+      21.034458333333333
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Ada jam gajah, pompa air, sampai boneka pelayan yang *bergerak* sendiri.",
+    "start": 22.254458333333336,
+    "end": 27.786166666666666,
+    "phr": [
+     [
+      22.254458333333336,
+      23.454458333333335
+     ],
+     [
+      23.814458333333334,
+      24.754458333333336
+     ],
+     [
+      25.094458333333336,
+      27.786166666666666
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Semua berawal dari ilmu. Allah mengajarkan manusia apa yang tidak *diketahuinya.* (QS. Al-'Alaq: 5)",
+    "start": 28.886166666666668,
+    "end": 37.878708333333336,
+    "phr": [
+     [
+      28.886166666666668,
+      30.786166666666666
+     ],
+     [
+      31.586166666666667,
+      34.24616666666667
+     ],
+     [
+      34.34616666666667,
+      35.30616666666667
+     ],
+     [
+      36.08616666666667,
+      36.84616666666667
+     ],
+     [
+      37.26616666666667,
+      37.87866666666667
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Ilmu itu amanah. Pakailah untuk *memudahkan* hidup orang lain.",
+    "start": 38.97870833333334,
+    "end": 43.85904166666667,
+    "phr": [
+     [
+      38.97870833333334,
+      40.598708333333335
+     ],
+     [
+      41.15870833333334,
+      43.85904166666667
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 44.85904166666667,
+    "end": 44.85904166666667
+   }
+  ]
+ ]
+}

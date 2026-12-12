@@ -1,0 +1,383 @@
+{
+ "dur": 49,
+ "bounds": [
+  0.6,
+  8.114,
+  15.527,
+  22.554,
+  29.186,
+  39.279,
+  45.459
+ ],
+ "sents": [
+  {
+   "scene": 0,
+   "start": 1.2,
+   "end": 7.313,
+   "words": [
+    {
+     "w": "Delapan",
+     "key": false,
+     "t": 1.2
+    },
+    {
+     "w": "ratus",
+     "key": false,
+     "t": 1.773
+    },
+    {
+     "w": "tahun",
+     "key": false,
+     "t": 2.156
+    },
+    {
+     "w": "lalu,",
+     "key": false,
+     "t": 2.538
+    },
+    {
+     "w": "seorang",
+     "key": false,
+     "t": 3.2
+    },
+    {
+     "w": "ilmuwan",
+     "key": false,
+     "t": 3.611
+    },
+    {
+     "w": "Muslim",
+     "key": false,
+     "t": 4.228
+    },
+    {
+     "w": "sudah",
+     "key": false,
+     "t": 4.64
+    },
+    {
+     "w": "membuat",
+     "key": false,
+     "t": 5.051
+    },
+    {
+     "w": "mesin",
+     "key": false,
+     "t": 5.462
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 5.874
+    },
+    {
+     "w": "bergerak",
+     "key": false,
+     "t": 6.079
+    },
+    {
+     "w": "sendiri.",
+     "key": true,
+     "t": 6.696
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 1,
+   "start": 8.413,
+   "end": 14.727,
+   "words": [
+    {
+     "w": "Namanya",
+     "key": false,
+     "t": 8.413
+    },
+    {
+     "w": "Al-Jazari,",
+     "key": true,
+     "t": 9.108
+    },
+    {
+     "w": "insinyur",
+     "key": false,
+     "t": 10.553
+    },
+    {
+     "w": "istana",
+     "key": false,
+     "t": 11.13
+    },
+    {
+     "w": "di",
+     "key": false,
+     "t": 11.707
+    },
+    {
+     "w": "kota",
+     "key": false,
+     "t": 11.9
+    },
+    {
+     "w": "Diyarbakir,",
+     "key": false,
+     "t": 12.284
+    },
+    {
+     "w": "abad",
+     "key": false,
+     "t": 13.473
+    },
+    {
+     "w": "ke-12.",
+     "key": false,
+     "t": 14.1
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 2,
+   "start": 15.827,
+   "end": 21.634,
+   "words": [
+    {
+     "w": "Tahun",
+     "key": false,
+     "t": 15.827
+    },
+    {
+     "w": "1206,",
+     "key": false,
+     "t": 16.68
+    },
+    {
+     "w": "ia",
+     "key": false,
+     "t": 17.207
+    },
+    {
+     "w": "menulis",
+     "key": false,
+     "t": 17.467
+    },
+    {
+     "w": "kitab",
+     "key": true,
+     "t": 18.249
+    },
+    {
+     "w": "berisi",
+     "key": false,
+     "t": 18.77
+    },
+    {
+     "w": "sekitar",
+     "key": false,
+     "t": 19.551
+    },
+    {
+     "w": "50",
+     "key": false,
+     "t": 20.332
+    },
+    {
+     "w": "mesin",
+     "key": false,
+     "t": 20.593
+    },
+    {
+     "w": "cerdik.",
+     "key": false,
+     "t": 21.114
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 3,
+   "start": 22.854,
+   "end": 28.386,
+   "words": [
+    {
+     "w": "Ada",
+     "key": false,
+     "t": 22.854
+    },
+    {
+     "w": "jam",
+     "key": false,
+     "t": 23.334
+    },
+    {
+     "w": "gajah,",
+     "key": false,
+     "t": 23.574
+    },
+    {
+     "w": "pompa",
+     "key": false,
+     "t": 24.414
+    },
+    {
+     "w": "air,",
+     "key": false,
+     "t": 25.041
+    },
+    {
+     "w": "sampai",
+     "key": false,
+     "t": 25.694
+    },
+    {
+     "w": "boneka",
+     "key": false,
+     "t": 26.053
+    },
+    {
+     "w": "pelayan",
+     "key": false,
+     "t": 26.592
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 27.13
+    },
+    {
+     "w": "bergerak",
+     "key": true,
+     "t": 27.309
+    },
+    {
+     "w": "sendiri.",
+     "key": false,
+     "t": 27.848
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 4,
+   "start": 29.486,
+   "end": 38.479,
+   "words": [
+    {
+     "w": "Semua",
+     "key": false,
+     "t": 29.486
+    },
+    {
+     "w": "berawal",
+     "key": false,
+     "t": 29.88
+    },
+    {
+     "w": "dari",
+     "key": false,
+     "t": 30.472
+    },
+    {
+     "w": "ilmu.",
+     "key": false,
+     "t": 30.866
+    },
+    {
+     "w": "Allah",
+     "key": false,
+     "t": 31.26
+    },
+    {
+     "w": "mengajarkan",
+     "key": false,
+     "t": 32.455
+    },
+    {
+     "w": "manusia",
+     "key": false,
+     "t": 33.243
+    },
+    {
+     "w": "apa",
+     "key": false,
+     "t": 33.835
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 34.229
+    },
+    {
+     "w": "tidak",
+     "key": false,
+     "t": 34.426
+    },
+    {
+     "w": "diketahuinya.",
+     "key": true,
+     "t": 34.82
+    }
+   ],
+   "pill": "QS. Al-'Alaq: 5",
+   "pill_t": 36.686
+  },
+  {
+   "scene": 5,
+   "start": 39.579,
+   "end": 44.459,
+   "words": [
+    {
+     "w": "Ilmu",
+     "key": false,
+     "t": 39.579
+    },
+    {
+     "w": "itu",
+     "key": false,
+     "t": 40.042
+    },
+    {
+     "w": "amanah.",
+     "key": false,
+     "t": 40.504
+    },
+    {
+     "w": "Pakailah",
+     "key": false,
+     "t": 41.759
+    },
+    {
+     "w": "untuk",
+     "key": false,
+     "t": 42.337
+    },
+    {
+     "w": "memudahkan",
+     "key": true,
+     "t": 42.723
+    },
+    {
+     "w": "hidup",
+     "key": false,
+     "t": 43.495
+    },
+    {
+     "w": "orang",
+     "key": false,
+     "t": 43.88
+    },
+    {
+     "w": "lain.",
+     "key": false,
+     "t": 44.266
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  }
+ ]
+}

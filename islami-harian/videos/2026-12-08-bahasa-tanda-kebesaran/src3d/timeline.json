@@ -1,0 +1,373 @@
+{
+ "dur": 40,
+ "bounds": [
+  0.6,
+  7.31,
+  13.26,
+  18.97,
+  23.805,
+  31.229,
+  36.431
+ ],
+ "sents": [
+  {
+   "scene": 0,
+   "start": 1.2,
+   "end": 6.51,
+   "words": [
+    {
+     "w": "Satu",
+     "key": false,
+     "t": 1.2
+    },
+    {
+     "w": "video",
+     "key": false,
+     "t": 1.579
+    },
+    {
+     "w": "bocah",
+     "key": false,
+     "t": 1.957
+    },
+    {
+     "w": "ngobrol",
+     "key": false,
+     "t": 2.336
+    },
+    {
+     "w": "pakai",
+     "key": false,
+     "t": 2.715
+    },
+    {
+     "w": "bahasa",
+     "key": false,
+     "t": 3.093
+    },
+    {
+     "w": "Inggris,",
+     "key": false,
+     "t": 3.661
+    },
+    {
+     "w": "langsung",
+     "key": false,
+     "t": 4.28
+    },
+    {
+     "w": "bikin",
+     "key": false,
+     "t": 4.685
+    },
+    {
+     "w": "satu",
+     "key": false,
+     "t": 5.091
+    },
+    {
+     "w": "negeri",
+     "key": false,
+     "t": 5.496
+    },
+    {
+     "w": "heboh.",
+     "key": true,
+     "t": 6.105
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 1,
+   "start": 7.61,
+   "end": 12.46,
+   "words": [
+    {
+     "w": "Lancar,",
+     "key": false,
+     "t": 7.61
+    },
+    {
+     "w": "santai,",
+     "key": false,
+     "t": 8.67
+    },
+    {
+     "w": "percaya",
+     "key": false,
+     "t": 9.75
+    },
+    {
+     "w": "diri,",
+     "key": false,
+     "t": 10.374
+    },
+    {
+     "w": "dan",
+     "key": false,
+     "t": 11.01
+    },
+    {
+     "w": "orang-orang",
+     "key": false,
+     "t": 11.191
+    },
+    {
+     "w": "pun",
+     "key": false,
+     "t": 11.916
+    },
+    {
+     "w": "kagum.",
+     "key": true,
+     "t": 12.097
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 2,
+   "start": 13.56,
+   "end": 18.17,
+   "words": [
+    {
+     "w": "Tapi",
+     "key": false,
+     "t": 13.56
+    },
+    {
+     "w": "tahukah",
+     "key": false,
+     "t": 13.794
+    },
+    {
+     "w": "kamu,",
+     "key": false,
+     "t": 14.145
+    },
+    {
+     "w": "belajar",
+     "key": false,
+     "t": 14.7
+    },
+    {
+     "w": "bahasa",
+     "key": false,
+     "t": 15.152
+    },
+    {
+     "w": "itu",
+     "key": false,
+     "t": 15.605
+    },
+    {
+     "w": "membuka",
+     "key": false,
+     "t": 15.907
+    },
+    {
+     "w": "pintu",
+     "key": false,
+     "t": 16.359
+    },
+    {
+     "w": "ilmu",
+     "key": false,
+     "t": 16.661
+    },
+    {
+     "w": "dan",
+     "key": false,
+     "t": 16.963
+    },
+    {
+     "w": "pintu",
+     "key": false,
+     "t": 17.114
+    },
+    {
+     "w": "silaturahmi.",
+     "key": true,
+     "t": 17.416
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 3,
+   "start": 19.27,
+   "end": 23.005,
+   "words": [
+    {
+     "w": "Dengan",
+     "key": false,
+     "t": 19.27
+    },
+    {
+     "w": "bahasa,",
+     "key": false,
+     "t": 19.63
+    },
+    {
+     "w": "kita",
+     "key": false,
+     "t": 20.53
+    },
+    {
+     "w": "bisa",
+     "key": false,
+     "t": 20.84
+    },
+    {
+     "w": "kenal",
+     "key": false,
+     "t": 21.149
+    },
+    {
+     "w": "saudara",
+     "key": false,
+     "t": 21.458
+    },
+    {
+     "w": "dari",
+     "key": false,
+     "t": 21.922
+    },
+    {
+     "w": "berbagai",
+     "key": false,
+     "t": 22.231
+    },
+    {
+     "w": "bangsa.",
+     "key": true,
+     "t": 22.695
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 4,
+   "start": 24.105,
+   "end": 30.429,
+   "words": [
+    {
+     "w": "Bahkan",
+     "key": false,
+     "t": 24.105
+    },
+    {
+     "w": "Allah",
+     "key": false,
+     "t": 24.447
+    },
+    {
+     "w": "menyebut",
+     "key": false,
+     "t": 24.79
+    },
+    {
+     "w": "perbedaan",
+     "key": false,
+     "t": 25.304
+    },
+    {
+     "w": "bahasa",
+     "key": false,
+     "t": 25.818
+    },
+    {
+     "w": "sebagai",
+     "key": false,
+     "t": 26.332
+    },
+    {
+     "w": "tanda",
+     "key": false,
+     "t": 26.846
+    },
+    {
+     "w": "kebesaran-Nya.",
+     "key": true,
+     "t": 27.188
+    }
+   ],
+   "pill": "QS. Ar-Rum: 22",
+   "pill_t": 28.625
+  },
+  {
+   "scene": 5,
+   "start": 31.529,
+   "end": 35.431,
+   "words": [
+    {
+     "w": "Bahasa",
+     "key": false,
+     "t": 31.529
+    },
+    {
+     "w": "apa",
+     "key": false,
+     "t": 31.935
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 32.206
+    },
+    {
+     "w": "mau",
+     "key": false,
+     "t": 32.341
+    },
+    {
+     "w": "kamu",
+     "key": false,
+     "t": 32.476
+    },
+    {
+     "w": "pelajari",
+     "key": true,
+     "t": 32.747
+    },
+    {
+     "w": "tahun",
+     "key": false,
+     "t": 33.288
+    },
+    {
+     "w": "depan?",
+     "key": false,
+     "t": 33.559
+    },
+    {
+     "w": "Tulis",
+     "key": false,
+     "t": 34.189
+    },
+    {
+     "w": "di",
+     "key": false,
+     "t": 34.436
+    },
+    {
+     "w": "komentar,",
+     "key": false,
+     "t": 34.559
+    },
+    {
+     "w": "ya.",
+     "key": false,
+     "t": 35.249
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  }
+ ]
+}

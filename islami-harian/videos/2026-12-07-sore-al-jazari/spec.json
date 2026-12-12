@@ -1,0 +1,16 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Charon", "theme": "parallax", "style3d": "retro", "character": "hasan",
+ "show_chars": true, "label": "KISAH TOKOH", "music_seed": 6, "pillar": "Kisah tokoh: Al-Jazari, insinyur mesin abad ke-12",
+ "thumb": {"headline": "Mesin yang *bergerak sendiri* 800 tahun lalu", "sub": "Kisah Tokoh  •  Al-Jazari", "icon": "book", "tag": "Kisah Tokoh", "pose": "think"},
+ "scenes": [
+  {"say": ["Delapan ratus tahun lalu, seorang ilmuwan Muslim sudah membuat mesin yang bergerak *sendiri*."], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Namanya Al-Jazari, insinyur istana di kota Diyarbakir, abad kedua belas.", "show": "Namanya *Al-Jazari*, insinyur istana di kota Diyarbakir, abad ke-12."}], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Tahun seribu dua ratus enam, ia menulis kitab berisi sekitar lima puluh mesin cerdik.", "show": "Tahun 1206, ia menulis *kitab* berisi sekitar 50 mesin cerdik."}], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Ada jam gajah, pompa air, sampai boneka pelayan yang *bergerak* sendiri."], "props": [], "chars": [{"id": "a", "pose": "shock", "face": "shock", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Semua berawal dari ilmu. Allah mengajarkan manusia apa yang tidak diketahuinya. Surat Al-Alaq, ayat lima.", "show": "Semua berawal dari ilmu. Allah mengajarkan manusia apa yang tidak *diketahuinya.* (QS. Al-'Alaq: 5)"}],
+   "props": [{"icon": "ayat", "ref": "96:5", "tr": "Dia mengajarkan manusia apa yang tidak diketahuinya", "x": 540, "y": 1150, "at": 1}],
+   "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Ilmu itu amanah. Pakailah untuk *memudahkan* hidup orang lain."], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Kisah tokoh tiap Senin & Kamis"}
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "engine": "Gemini gemini-3.8-flash-tts / Bodi (per scene)",
+ "duration": 34,
+ "frames": 1020,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "bounds": [
+  0.0,
+  4.222708333333333,
+  9.75195833333333,
+  15.784541666666666,
+  25.502666666666666,
+  30.454
+ ],
+ "timeline": [
+  [
+   {
+    "show": "Tiap hari keluar rumah, tapi sudah *dijaga* belum?",
+    "start": 0.7,
+    "end": 3.4227083333333335,
+    "phr": [
+     [
+      0.7,
+      1.92
+     ],
+     [
+      2.2600000000000002,
+      3.4227083333333335
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Caranya cuma satu kalimat, dibaca pas *melangkah* keluar pintu.",
+    "start": 4.522708333333333,
+    "end": 8.951958333333332,
+    "phr": [
+     [
+      4.522708333333333,
+      6.502708333333333
+     ],
+     [
+      6.9627083333333335,
+      8.951916666666667
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "*Bismillahi tawakkaltu 'alallah*, laa haula wa laa quwwata illaa billah.",
+    "start": 10.051958333333332,
+    "end": 14.904541666666665,
+    "phr": [
+     [
+      10.051958333333332,
+      12.031958333333332
+     ],
+     [
+      12.491958333333331,
+      14.904541666666665
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Kata Nabi, yang membacanya akan diberi *petunjuk*, *dicukupi*, dan *dilindungi.* (HR. Abu Dawud 5095)",
+    "start": 16.084541666666667,
+    "end": 24.702666666666666,
+    "phr": [
+     [
+      16.084541666666667,
+      16.744541666666667
+     ],
+     [
+      17.224541666666667,
+      20.024541666666668
+     ],
+     [
+      20.364541666666668,
+      21.024541666666668
+     ],
+     [
+      21.584541666666667,
+      22.024541666666668
+     ],
+     [
+      22.104541666666666,
+      22.684541666666668
+     ],
+     [
+      22.984541666666665,
+      24.702624999999998
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Besok pagi coba baca, lalu tulis *amin* di komentar.",
+    "start": 25.802666666666667,
+    "end": 29.454,
+    "phr": [
+     [
+      25.802666666666667,
+      27.322666666666667
+     ],
+     [
+      27.802666666666667,
+      29.454
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 30.454,
+    "end": 30.454
+   }
+  ]
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Bodi", "theme": "comic", "style3d": "kinetic-typography", "character": "rahman",
+ "show_chars": true, "label": "HIKMAH PAGI", "music_seed": 6, "pillar": "Hikmah Pagi: candaan yang melukai",
+ "thumb": {"headline": "Cuma *bercanda*, kok harus minta *maaf?*", "sub": "Hikmah Pagi  •  HR. Bukhari 6018", "icon": "chat", "tag": "Hikmah Pagi", "pose": "think"},
+ "scenes": [
+  {"say": ["Lagi ramai, niatnya cuma *bercanda*, ujungnya harus minta *maaf.*"], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Yang tertawa cuma sebentar, tapi yang *terluka* bisa lama."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Nabi bersabda, siapa beriman kepada Allah dan hari akhir, hendaklah berkata baik atau diam. Diriwayatkan Bukhari, nomor enam ribu delapan belas.", "show": "Nabi bersabda, siapa beriman kepada Allah dan hari akhir, hendaklah berkata *baik* atau *diam.* (HR. Bukhari 6018)"}], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "happy", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Jadi sebelum bercanda, tanya dulu, ini bikin dia *senyum*, atau bikin dia *sakit?*"], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Pernah kena candaan yang nyakitin? Cerita di *komentar* ya."], "props": [], "chars": [{"id": "a", "pose": "thumbs", "face": "happy", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Cerita di komentar"}
+ ]
+}

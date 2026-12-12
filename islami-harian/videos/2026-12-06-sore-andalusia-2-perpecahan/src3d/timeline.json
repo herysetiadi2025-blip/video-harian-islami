@@ -1,0 +1,363 @@
+{
+ "dur": 51,
+ "bounds": [
+  0.6,
+  7.151,
+  13.752,
+  20.705,
+  27.402,
+  40.008,
+  47.418
+ ],
+ "sents": [
+  {
+   "scene": 0,
+   "start": 1.2,
+   "end": 6.351,
+   "words": [
+    {
+     "w": "Bagaimana",
+     "key": false,
+     "t": 1.2
+    },
+    {
+     "w": "satu",
+     "key": false,
+     "t": 2.024
+    },
+    {
+     "w": "negeri",
+     "key": false,
+     "t": 2.436
+    },
+    {
+     "w": "besar",
+     "key": false,
+     "t": 3.054
+    },
+    {
+     "w": "bisa",
+     "key": false,
+     "t": 3.467
+    },
+    {
+     "w": "pecah",
+     "key": false,
+     "t": 3.879
+    },
+    {
+     "w": "jadi",
+     "key": false,
+     "t": 4.291
+    },
+    {
+     "w": "dua",
+     "key": true,
+     "t": 4.703
+    },
+    {
+     "w": "puluh",
+     "key": true,
+     "t": 4.909
+    },
+    {
+     "w": "lebih",
+     "key": false,
+     "t": 5.321
+    },
+    {
+     "w": "kerajaan?",
+     "key": false,
+     "t": 5.733
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 1,
+   "start": 7.451,
+   "end": 12.952,
+   "words": [
+    {
+     "w": "Tahun",
+     "key": false,
+     "t": 7.451
+    },
+    {
+     "w": "1031,",
+     "key": false,
+     "t": 8.718
+    },
+    {
+     "w": "Khilafah",
+     "key": false,
+     "t": 9.871
+    },
+    {
+     "w": "Cordoba",
+     "key": false,
+     "t": 10.642
+    },
+    {
+     "w": "resmi",
+     "key": false,
+     "t": 11.412
+    },
+    {
+     "w": "dibubarkan.",
+     "key": true,
+     "t": 11.925
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 2,
+   "start": 14.052,
+   "end": 19.905,
+   "words": [
+    {
+     "w": "Lahirlah",
+     "key": false,
+     "t": 14.052
+    },
+    {
+     "w": "zaman",
+     "key": false,
+     "t": 14.76
+    },
+    {
+     "w": "Muluk",
+     "key": true,
+     "t": 15.232
+    },
+    {
+     "w": "ath-Thawaif,",
+     "key": true,
+     "t": 15.704
+    },
+    {
+     "w": "raja-raja",
+     "key": false,
+     "t": 16.992
+    },
+    {
+     "w": "kecil",
+     "key": false,
+     "t": 17.721
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 18.085
+    },
+    {
+     "w": "berdiri",
+     "key": false,
+     "t": 18.267
+    },
+    {
+     "w": "sendiri-sendiri.",
+     "key": false,
+     "t": 18.813
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 3,
+   "start": 21.005,
+   "end": 26.602,
+   "words": [
+    {
+     "w": "Bukannya",
+     "key": false,
+     "t": 21.005
+    },
+    {
+     "w": "bersatu,",
+     "key": false,
+     "t": 21.625
+    },
+    {
+     "w": "mereka",
+     "key": false,
+     "t": 22.705
+    },
+    {
+     "w": "malah",
+     "key": false,
+     "t": 23.165
+    },
+    {
+     "w": "saling",
+     "key": false,
+     "t": 23.472
+    },
+    {
+     "w": "serang,",
+     "key": true,
+     "t": 23.778
+    },
+    {
+     "w": "saudara",
+     "key": false,
+     "t": 24.465
+    },
+    {
+     "w": "melawan",
+     "key": false,
+     "t": 25.177
+    },
+    {
+     "w": "saudara.",
+     "key": false,
+     "t": 25.89
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 4,
+   "start": 27.702,
+   "end": 39.008,
+   "words": [
+    {
+     "w": "Padahal",
+     "key": false,
+     "t": 27.702
+    },
+    {
+     "w": "Allah",
+     "key": false,
+     "t": 28.449
+    },
+    {
+     "w": "sudah",
+     "key": false,
+     "t": 28.947
+    },
+    {
+     "w": "mengingatkan,",
+     "key": false,
+     "t": 29.445
+    },
+    {
+     "w": "jangan",
+     "key": false,
+     "t": 30.761
+    },
+    {
+     "w": "berselisih,",
+     "key": false,
+     "t": 31.259
+    },
+    {
+     "w": "nanti",
+     "key": false,
+     "t": 32.715
+    },
+    {
+     "w": "kalian",
+     "key": false,
+     "t": 33.213
+    },
+    {
+     "w": "gentar",
+     "key": false,
+     "t": 33.712
+    },
+    {
+     "w": "dan",
+     "key": false,
+     "t": 34.21
+    },
+    {
+     "w": "kekuatan",
+     "key": true,
+     "t": 34.459
+    },
+    {
+     "w": "kalian",
+     "key": false,
+     "t": 35.206
+    },
+    {
+     "w": "hilang.",
+     "key": false,
+     "t": 36.264
+    }
+   ],
+   "pill": "QS. Al-Anfal: 46",
+   "pill_t": 37.162
+  },
+  {
+   "scene": 5,
+   "start": 40.308,
+   "end": 46.418,
+   "words": [
+    {
+     "w": "Lalu,",
+     "key": false,
+     "t": 40.308
+    },
+    {
+     "w": "ke",
+     "key": false,
+     "t": 41.468
+    },
+    {
+     "w": "mana",
+     "key": false,
+     "t": 41.622
+    },
+    {
+     "w": "mereka",
+     "key": false,
+     "t": 41.93
+    },
+    {
+     "w": "minta",
+     "key": true,
+     "t": 42.392
+    },
+    {
+     "w": "tolong?",
+     "key": true,
+     "t": 42.7
+    },
+    {
+     "w": "Simak",
+     "key": false,
+     "t": 43.828
+    },
+    {
+     "w": "bagian",
+     "key": false,
+     "t": 44.281
+    },
+    {
+     "w": "tiga,",
+     "key": false,
+     "t": 44.735
+    },
+    {
+     "w": "besok",
+     "key": false,
+     "t": 45.708
+    },
+    {
+     "w": "sore.",
+     "key": false,
+     "t": 46.063
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  }
+ ]
+}

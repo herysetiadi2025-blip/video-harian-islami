@@ -1,0 +1,148 @@
+{
+ "engine": "Gemini gemini (cached) / Bodi (per scene)",
+ "duration": 40,
+ "frames": 1200,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "bounds": [
+  0.0,
+  6.710166666666667,
+  12.659583333333332,
+  18.370250000000002,
+  23.204750000000004,
+  30.62941666666667,
+  35.83133333333333
+ ],
+ "timeline": [
+  [
+   {
+    "show": "Satu video bocah ngobrol pakai bahasa Inggris, langsung bikin satu negeri *heboh*.",
+    "start": 0.6,
+    "end": 5.910166666666666,
+    "phr": [
+     [
+      0.6,
+      3.44
+     ],
+     [
+      3.68,
+      5.910166666666666
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Lancar, santai, percaya diri, dan orang-orang pun *kagum*.",
+    "start": 7.010166666666667,
+    "end": 11.859583333333333,
+    "phr": [
+     [
+      7.010166666666667,
+      7.830166666666667
+     ],
+     [
+      8.070166666666667,
+      8.850166666666667
+     ],
+     [
+      9.150166666666667,
+      10.190166666666666
+     ],
+     [
+      10.410166666666667,
+      11.859583333333333
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Tapi tahukah kamu, belajar bahasa itu membuka pintu ilmu dan pintu *silaturahmi*.",
+    "start": 12.959583333333333,
+    "end": 17.57025,
+    "phr": [
+     [
+      12.959583333333333,
+      13.779583333333333
+     ],
+     [
+      14.099583333333333,
+      17.57025
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Dengan bahasa, kita bisa kenal saudara dari berbagai *bangsa*.",
+    "start": 18.670250000000003,
+    "end": 22.404750000000003,
+    "phr": [
+     [
+      18.670250000000003,
+      19.57025
+     ],
+     [
+      19.930250000000004,
+      22.404750000000003
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Bahkan Allah menyebut perbedaan bahasa sebagai tanda *kebesaran-Nya.* (QS. Ar-Rum: 22)",
+    "start": 23.504750000000005,
+    "end": 29.82941666666667,
+    "phr": [
+     [
+      23.504750000000005,
+      27.184750000000005
+     ],
+     [
+      27.664750000000005,
+      27.924750000000003
+     ],
+     [
+      28.024750000000004,
+      28.924750000000003
+     ],
+     [
+      29.004750000000005,
+      29.82941666666667
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Bahasa apa yang mau kamu *pelajari* tahun depan? Tulis di komentar, ya.",
+    "start": 30.929416666666672,
+    "end": 34.83133333333334,
+    "phr": [
+     [
+      30.929416666666672,
+      33.22941666666667
+     ],
+     [
+      33.58941666666667,
+      34.329416666666674
+     ],
+     [
+      34.649416666666674,
+      34.83133333333334
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 35.83133333333333,
+    "end": 35.83133333333333
+   }
+  ]
+ ]
+}

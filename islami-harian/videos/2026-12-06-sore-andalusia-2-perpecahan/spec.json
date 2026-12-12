@@ -1,0 +1,16 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Charon", "theme": "parallax", "style3d": "cinematic", "character": "hasan",
+ "show_chars": true, "label": "SERI ANDALUSIA", "music_seed": 4, "pillar": "Seri bersambung: Runtuhnya Andalusia, bagian 2",
+ "thumb": {"headline": "Satu negeri pecah jadi *20* kerajaan", "sub": "Runtuhnya Andalusia  •  Bagian 2", "icon": "book", "tag": "Seri Andalusia", "pose": "think"},
+ "scenes": [
+  {"say": ["Bagaimana satu negeri besar bisa pecah jadi *dua puluh* lebih kerajaan?"], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Tahun seribu tiga puluh satu, Khilafah Cordoba resmi dibubarkan.", "show": "Tahun 1031, Khilafah Cordoba resmi *dibubarkan.*"}], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Lahirlah zaman Muluk at-Tawaif, raja-raja kecil yang berdiri sendiri-sendiri.", "show": "Lahirlah zaman *Muluk ath-Thawaif*, raja-raja kecil yang berdiri sendiri-sendiri."}], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Bukannya bersatu, mereka malah saling *serang*, saudara melawan saudara."], "props": [], "chars": [{"id": "a", "pose": "shock", "face": "shock", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Padahal Allah sudah mengingatkan, jangan berselisih, nanti kalian gentar dan kekuatan kalian hilang. Surat Al-Anfal, ayat empat puluh enam.", "show": "Padahal Allah sudah mengingatkan, jangan berselisih, nanti kalian gentar dan *kekuatan* kalian hilang. (QS. Al-Anfal: 46)"}],
+   "props": [{"icon": "ayat", "ref": "8:46", "tr": "Dan taatilah Allah dan Rasul-Nya dan janganlah kamu berselisih, yang menyebabkan kamu menjadi gentar dan kekuatanmu hilang dan bersabarlah. Sungguh, Allah bersama orang-orang sabar", "x": 540, "y": 1150, "at": 1}],
+   "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Lalu, ke mana mereka *minta tolong?* Simak bagian tiga, besok sore."], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Bagian 3 besok 18.30"}
+ ]
+}

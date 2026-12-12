@@ -1,0 +1,16 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Bodi", "theme": "parallax", "style3d": "ui-ux", "character": "rahman",
+ "show_chars": true, "label": "HIKMAH PAGI", "music_seed": 3, "pillar": "Hikmah Pagi: bocah viral jago bahasa Inggris",
+ "thumb": {"headline": "Bisa banyak *bahasa*, ternyata tanda *kebesaran* Allah", "sub": "Hikmah Pagi  •  QS. Ar-Rum: 22", "icon": "chat", "tag": "Hikmah Pagi", "pose": "think"},
+ "scenes": [
+  {"say": ["Satu video bocah ngobrol pakai bahasa Inggris, langsung bikin satu negeri *heboh*."], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Lancar, santai, percaya diri, dan orang-orang pun *kagum*."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Tapi tahukah kamu, belajar bahasa itu membuka pintu ilmu dan pintu *silaturahmi*."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Dengan bahasa, kita bisa kenal saudara dari berbagai *bangsa*."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Bahkan Allah menyebut perbedaan bahasa sebagai tanda kebesaran-Nya. Surat Ar-Rum, ayat dua puluh dua.", "show": "Bahkan Allah menyebut perbedaan bahasa sebagai tanda *kebesaran-Nya.* (QS. Ar-Rum: 22)"}],
+   "props": [{"icon": "ayat", "ref": "30:22", "tr": "Dan di antara tanda-tanda (kebesaran)-Nya ialah penciptaan langit dan bumi, perbedaan bahasamu dan warna kulitmu. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda bagi orang-orang yang mengetahui", "x": 540, "y": 1150, "at": 1}],
+   "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Bahasa apa yang mau kamu *pelajari* tahun depan? Tulis di komentar, ya."], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Hikmah Pagi tiap hari 06.30"}
+ ]
+}

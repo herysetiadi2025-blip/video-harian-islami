@@ -1,0 +1,328 @@
+{
+ "dur": 39,
+ "bounds": [
+  0.6,
+  6.362,
+  11.896,
+  22.884,
+  31.129,
+  35.311
+ ],
+ "sents": [
+  {
+   "scene": 0,
+   "start": 1.2,
+   "end": 5.562,
+   "words": [
+    {
+     "w": "Lagi",
+     "key": false,
+     "t": 1.2
+    },
+    {
+     "w": "ramai,",
+     "key": false,
+     "t": 1.5
+    },
+    {
+     "w": "niatnya",
+     "key": false,
+     "t": 2.38
+    },
+    {
+     "w": "cuma",
+     "key": false,
+     "t": 2.717
+    },
+    {
+     "w": "bercanda,",
+     "key": true,
+     "t": 3.054
+    },
+    {
+     "w": "ujungnya",
+     "key": false,
+     "t": 4.06
+    },
+    {
+     "w": "harus",
+     "key": false,
+     "t": 4.623
+    },
+    {
+     "w": "minta",
+     "key": false,
+     "t": 4.999
+    },
+    {
+     "w": "maaf.",
+     "key": true,
+     "t": 5.374
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 1,
+   "start": 6.662,
+   "end": 10.976,
+   "words": [
+    {
+     "w": "Yang",
+     "key": false,
+     "t": 6.662
+    },
+    {
+     "w": "tertawa",
+     "key": false,
+     "t": 6.862
+    },
+    {
+     "w": "cuma",
+     "key": false,
+     "t": 7.462
+    },
+    {
+     "w": "sebentar,",
+     "key": false,
+     "t": 7.862
+    },
+    {
+     "w": "tapi",
+     "key": false,
+     "t": 9.022
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 9.413
+    },
+    {
+     "w": "terluka",
+     "key": true,
+     "t": 9.608
+    },
+    {
+     "w": "bisa",
+     "key": false,
+     "t": 10.194
+    },
+    {
+     "w": "lama.",
+     "key": false,
+     "t": 10.585
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 2,
+   "start": 12.196,
+   "end": 21.944,
+   "words": [
+    {
+     "w": "Nabi",
+     "key": false,
+     "t": 12.196
+    },
+    {
+     "w": "bersabda,",
+     "key": false,
+     "t": 12.524
+    },
+    {
+     "w": "siapa",
+     "key": false,
+     "t": 13.636
+    },
+    {
+     "w": "beriman",
+     "key": false,
+     "t": 13.983
+    },
+    {
+     "w": "kepada",
+     "key": false,
+     "t": 14.503
+    },
+    {
+     "w": "Allah",
+     "key": false,
+     "t": 15.023
+    },
+    {
+     "w": "dan",
+     "key": false,
+     "t": 15.369
+    },
+    {
+     "w": "hari",
+     "key": false,
+     "t": 15.543
+    },
+    {
+     "w": "akhir,",
+     "key": false,
+     "t": 15.889
+    },
+    {
+     "w": "hendaklah",
+     "key": false,
+     "t": 16.636
+    },
+    {
+     "w": "berkata",
+     "key": false,
+     "t": 17.194
+    },
+    {
+     "w": "baik",
+     "key": true,
+     "t": 17.752
+    },
+    {
+     "w": "atau",
+     "key": false,
+     "t": 17.938
+    },
+    {
+     "w": "diam.",
+     "key": true,
+     "t": 18.31
+    }
+   ],
+   "pill": "HR. Bukhari 6018",
+   "pill_t": 19.096
+  },
+  {
+   "scene": 3,
+   "start": 23.184,
+   "end": 30.329,
+   "words": [
+    {
+     "w": "Jadi",
+     "key": false,
+     "t": 23.184
+    },
+    {
+     "w": "sebelum",
+     "key": false,
+     "t": 23.769
+    },
+    {
+     "w": "bercanda,",
+     "key": false,
+     "t": 24.647
+    },
+    {
+     "w": "tanya",
+     "key": false,
+     "t": 25.724
+    },
+    {
+     "w": "dulu,",
+     "key": false,
+     "t": 26.204
+    },
+    {
+     "w": "ini",
+     "key": false,
+     "t": 27.044
+    },
+    {
+     "w": "bikin",
+     "key": false,
+     "t": 27.541
+    },
+    {
+     "w": "dia",
+     "key": false,
+     "t": 28.038
+    },
+    {
+     "w": "senyum,",
+     "key": true,
+     "t": 28.287
+    },
+    {
+     "w": "atau",
+     "key": false,
+     "t": 29.104
+    },
+    {
+     "w": "bikin",
+     "key": false,
+     "t": 29.454
+    },
+    {
+     "w": "dia",
+     "key": false,
+     "t": 29.804
+    },
+    {
+     "w": "sakit?",
+     "key": true,
+     "t": 29.979
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 4,
+   "start": 31.429,
+   "end": 34.311,
+   "words": [
+    {
+     "w": "Pernah",
+     "key": false,
+     "t": 31.429
+    },
+    {
+     "w": "kena",
+     "key": false,
+     "t": 31.725
+    },
+    {
+     "w": "candaan",
+     "key": false,
+     "t": 32.021
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 32.317
+    },
+    {
+     "w": "nyakitin?",
+     "key": false,
+     "t": 32.465
+    },
+    {
+     "w": "Cerita",
+     "key": false,
+     "t": 33.389
+    },
+    {
+     "w": "di",
+     "key": false,
+     "t": 33.735
+    },
+    {
+     "w": "komentar",
+     "key": true,
+     "t": 33.85
+    },
+    {
+     "w": "ya.",
+     "key": false,
+     "t": 34.196
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  }
+ ]
+}

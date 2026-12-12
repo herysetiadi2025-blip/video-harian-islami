@@ -1,0 +1,134 @@
+{
+ "engine": "Gemini gemini-3.8-flash-tts / Bodi (per scene)",
+ "duration": 39,
+ "frames": 1170,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "bounds": [
+  0.0,
+  5.7616249999999996,
+  11.296124999999998,
+  22.284208333333336,
+  30.528833333333335,
+  34.71104166666667
+ ],
+ "timeline": [
+  [
+   {
+    "show": "Lagi ramai, niatnya cuma *bercanda*, ujungnya harus minta *maaf.*",
+    "start": 0.6,
+    "end": 4.961625,
+    "phr": [
+     [
+      0.6,
+      1.2
+     ],
+     [
+      1.7799999999999998,
+      2.96
+     ],
+     [
+      3.46,
+      4.961625
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Yang tertawa cuma sebentar, tapi yang *terluka* bisa lama.",
+    "start": 6.061624999999999,
+    "end": 10.376125,
+    "phr": [
+     [
+      6.061624999999999,
+      7.861624999999999
+     ],
+     [
+      8.421624999999999,
+      10.376125
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Nabi bersabda, siapa beriman kepada Allah dan hari akhir, hendaklah berkata *baik* atau *diam.* (HR. Bukhari 6018)",
+    "start": 11.596124999999999,
+    "end": 21.344208333333334,
+    "phr": [
+     [
+      11.596124999999999,
+      12.416125
+     ],
+     [
+      13.036125,
+      15.636125
+     ],
+     [
+      16.036125000000002,
+      17.896125
+     ],
+     [
+      18.496125000000003,
+      19.576125
+     ],
+     [
+      19.716125,
+      21.344208333333334
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Jadi sebelum bercanda, tanya dulu, ini bikin dia *senyum*, atau bikin dia *sakit?*",
+    "start": 22.584208333333336,
+    "end": 29.728833333333334,
+    "phr": [
+     [
+      22.584208333333336,
+      24.924208333333336
+     ],
+     [
+      25.124208333333335,
+      26.084208333333336
+     ],
+     [
+      26.444208333333336,
+      28.184208333333338
+     ],
+     [
+      28.504208333333338,
+      29.728833333333334
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Pernah kena candaan yang nyakitin? Cerita di *komentar* ya.",
+    "start": 30.828833333333336,
+    "end": 33.71104166666667,
+    "phr": [
+     [
+      30.828833333333336,
+      32.30883333333333
+     ],
+     [
+      32.788833333333336,
+      33.71104166666667
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 34.71104166666667,
+    "end": 34.71104166666667
+   }
+  ]
+ ]
+}

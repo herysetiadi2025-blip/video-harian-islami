@@ -1,0 +1,13 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Bodi", "theme": "corporate", "style3d": "flat-design", "character": "rahman",
+ "show_chars": true, "label": "AMALAN HARIAN", "music_seed": 11, "pillar": "Amalan Harian: doa keluar rumah",
+ "thumb": {"headline": "Keluar rumah, sudah *dijaga* belum?", "sub": "Amalan Harian  •  HR. Abu Dawud 5095", "icon": "home", "tag": "Amalan Harian", "pose": "think"},
+ "scenes": [
+  {"say": ["Tiap hari keluar rumah, tapi sudah *dijaga* belum?"], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Caranya cuma satu kalimat, dibaca pas *melangkah* keluar pintu."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Bismillahi tawakkaltu 'alallah, laa haula wa laa quwwata illaa billah.", "show": "*Bismillahi tawakkaltu 'alallah*, laa haula wa laa quwwata illaa billah."}], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "happy", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Kata Nabi, yang membacanya akan diberi petunjuk, dicukupi, dan dilindungi. Diriwayatkan Abu Dawud, nomor lima ribu sembilan puluh lima.", "show": "Kata Nabi, yang membacanya akan diberi *petunjuk*, *dicukupi*, dan *dilindungi.* (HR. Abu Dawud 5095)"}], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "happy", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Besok pagi coba baca, lalu tulis *amin* di komentar."], "props": [], "chars": [{"id": "a", "pose": "thumbs", "face": "happy", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Tulis amin di komentar"}
+ ]
+}
