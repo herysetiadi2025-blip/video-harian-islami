@@ -1,0 +1,277 @@
+{
+ "brand": "Belajar Sejarah Islam",
+ "voice": "Bodi",
+ "thumb": {
+  "headline": "Jalan ke *surga* yang malah banyak *dihindari?*",
+  "sub": "Kemarin ramai \"Hari Bolos Sekolah Nasional\"",
+  "icon": "book",
+  "pose": "shock",
+  "face": "shock",
+  "tag": "HR. Muslim no. 2699"
+ },
+ "scenes": [
+  {
+   "say": [
+    "Ada satu jalan yang kata Rasulullah, bisa mengantarkan kamu ke *surga*.",
+    "Tapi kemarin, banyak yang justru *kabur* dari jalan itu."
+   ],
+   "props": [
+    {
+     "icon": "question",
+     "x": 600,
+     "y": 1030,
+     "size": 300,
+     "at": 0
+    },
+    {
+     "icon": "exclaim",
+     "x": 830,
+     "y": 870,
+     "size": 140,
+     "at": "kabur",
+     "shake": true
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 240,
+     "pose": "think",
+     "poses": [
+      {
+       "at": "kabur",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "say": "Tanggal dua Desember, ramai disebut hari bolos sekolah nasional.",
+     "show": "Tanggal 2 Desember, ramai disebut *Hari* *Bolos* *Sekolah* *Nasional.*"
+    },
+    "Padahal, itu cuma tren *meme* dari luar negeri."
+   ],
+   "props": [
+    {
+     "icon": "phone",
+     "x": 580,
+     "y": 1030,
+     "size": 320,
+     "at": 0
+    },
+    {
+     "icon": "school",
+     "x": 830,
+     "y": 1200,
+     "size": 180,
+     "at": 0,
+     "delay": 0.5
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 230,
+     "pose": "idle",
+     "poses": [
+      {
+       "at": 1,
+       "pose": "shrug"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    "Nah, jalan yang dimaksud tadi adalah *menuntut* *ilmu*.",
+    "Siapa yang menempuh jalan untuk mencari ilmu, Allah mudahkan baginya *jalan* *menuju* *surga*."
+   ],
+   "props": [
+    {
+     "icon": "rays",
+     "x": 580,
+     "y": 980,
+     "size": 540,
+     "at": 0,
+     "float": false
+    },
+    {
+     "icon": "book",
+     "x": 580,
+     "y": 1050,
+     "size": 300,
+     "at": 0,
+     "delay": 0.2
+    },
+    {
+     "icon": "text",
+     "text": "HR. Muslim no. 2699",
+     "fs": 50,
+     "color": 2,
+     "x": 700,
+     "y": 1330,
+     "at": 1,
+     "float": false
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 200,
+     "pose": "explain",
+     "talk": true,
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "say": [
+    "Bahkan, menuntut ilmu itu *wajib*, bagi setiap muslim."
+   ],
+   "props": [
+    {
+     "icon": "scroll",
+     "x": 580,
+     "y": 1030,
+     "size": 300,
+     "at": 0
+    },
+    {
+     "icon": "text",
+     "text": "HR. Ibnu Majah no. 224",
+     "fs": 50,
+     "color": 2,
+     "x": 700,
+     "y": 1330,
+     "at": 0,
+     "delay": 0.5,
+     "float": false
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 200,
+     "pose": "point",
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "say": "Dan Allah berjanji di surat Al Mujadilah, ayat sebelas.",
+     "show": "Dan Allah berjanji di *QS.* *Al-Mujadilah* *ayat* *11:*"
+    },
+    {
+     "say": "Niscaya Allah akan mengangkat derajat orang-orang yang beriman di antaramu, dan orang-orang yang diberi ilmu, beberapa derajat.",
+     "show": "Niscaya Allah akan *mengangkat* derajat orang-orang yang beriman di antaramu, dan orang-orang yang diberi *ilmu*, beberapa derajat."
+    }
+   ],
+   "props": [
+    {
+     "icon": "ayat",
+     "ref": "58:11",
+     "words": [
+      17,
+      26
+     ],
+     "tr": "niscaya Allah akan mengangkat (derajat) orang-orang yang beriman di antaramu dan orang-orang yang diberi ilmu beberapa derajat",
+     "label": "QS. Al-Mujadilah : 11",
+     "x": 540,
+     "y": 1080,
+     "at": 0,
+     "delay": 0.3,
+     "float": false
+    }
+   ],
+   "chars": [],
+   "stage": false
+  },
+  {
+   "say": [
+    "Jadi, *sekolah* itu bukan sekadar absen dan PR.",
+    "Niatkan karena Allah, biar *capeknya* jadi *pahala*."
+   ],
+   "props": [
+    {
+     "icon": "school",
+     "x": 580,
+     "y": 1020,
+     "size": 300,
+     "at": 0
+    },
+    {
+     "icon": "heart",
+     "x": 820,
+     "y": 860,
+     "size": 150,
+     "at": "pahala"
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 220,
+     "pose": "hips",
+     "scale": 0.9,
+     "poses": [
+      {
+       "at": 1,
+       "pose": "thumbs",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    "Kamu tim rajin, atau tim bolos? Tulis di *komentar* ya!",
+    "Dan *bagikan* ke temanmu yang lagi malas sekolah."
+   ],
+   "props": [
+    {
+     "icon": "chat",
+     "x": 580,
+     "y": 1030,
+     "size": 300,
+     "at": 0
+    },
+    {
+     "icon": "share",
+     "x": 830,
+     "y": 870,
+     "size": 140,
+     "at": "bagikan"
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 230,
+     "scale": 0.9,
+     "pose": "explain",
+     "talk": true,
+     "poses": [
+      {
+       "at": 1,
+       "pose": "wave",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "thanks": "Terima kasih telah menyimak",
+   "cta": "Follow buat kajian tiap pagi"
+  }
+ ]
+}

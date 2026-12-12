@@ -1,0 +1,138 @@
+{
+ "dur": 13.684,
+ "bounds": [
+  0.6,
+  5.651,
+  5.751,
+  5.851,
+  12.084
+ ],
+ "sents": [
+  {
+   "scene": 0,
+   "start": 0.9,
+   "end": 5.401,
+   "words": [
+    {
+     "w": "Angka",
+     "key": false,
+     "t": 0.9
+    },
+    {
+     "w": "nol",
+     "key": true,
+     "t": 1.282
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 1.473
+    },
+    {
+     "w": "kamu",
+     "key": false,
+     "t": 1.664
+    },
+    {
+     "w": "tulis",
+     "key": false,
+     "t": 2.045
+    },
+    {
+     "w": "tiap",
+     "key": false,
+     "t": 2.427
+    },
+    {
+     "w": "hari,",
+     "key": false,
+     "t": 2.618
+    },
+    {
+     "w": "ternyata",
+     "key": false,
+     "t": 3.38
+    },
+    {
+     "w": "punya",
+     "key": false,
+     "t": 3.956
+    },
+    {
+     "w": "cerita",
+     "key": true,
+     "t": 4.34
+    },
+    {
+     "w": "panjang.",
+     "key": false,
+     "t": 4.917
+    }
+   ],
+   "pill": null
+  },
+  {
+   "scene": 1,
+   "start": 5.851,
+   "end": 11.384,
+   "words": [
+    {
+     "w": "Ia",
+     "key": false,
+     "t": 5.851
+    },
+    {
+     "w": "sampai",
+     "key": false,
+     "t": 6.059
+    },
+    {
+     "w": "ke",
+     "key": false,
+     "t": 6.477
+    },
+    {
+     "w": "Eropa",
+     "key": true,
+     "t": 6.686
+    },
+    {
+     "w": "lewat",
+     "key": false,
+     "t": 7.312
+    },
+    {
+     "w": "buku",
+     "key": false,
+     "t": 7.729
+    },
+    {
+     "w": "Al-Khawarizmi,",
+     "key": true,
+     "t": 8.147
+    },
+    {
+     "w": "ilmuwan",
+     "key": false,
+     "t": 9.571
+    },
+    {
+     "w": "Muslim",
+     "key": false,
+     "t": 10.142
+    },
+    {
+     "w": "dari",
+     "key": false,
+     "t": 10.523
+    },
+    {
+     "w": "Baghdad.",
+     "key": true,
+     "t": 10.904
+    }
+   ],
+   "pill": null
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Bodi", "theme": "corporate", "label": "HIKMAH PAGI", "music_seed": 4,
+ "thumb": {"headline": "Makin sering *pamer*, kok makin *gelisah?*", "sub": "Hikmah Pagi  •  QS. Luqman: 18", "icon": "phone", "tag": "Hikmah Pagi"},
+ "scenes": [
+  {"say": ["Kenapa makin sering *pamer*, hati malah makin *gelisah?*",
+           "Karena pujian cepat habis, besok harus pamer lagi."],
+   "props": [{"icon": "phone", "x": 540, "y": 1180, "size": 400, "at": 0, "until": 1},
+             {"icon": "chart", "x": 540, "y": 1180, "size": 420, "at": 1, "values": [0.95, 0.7, 0.42, 0.18]}]},
+  {"say": ["Padahal Al-Qur'an sudah mengingatkannya.",
+           "Dan janganlah berjalan di bumi dengan *angkuh.* Sungguh, Allah tidak menyukai orang yang sombong dan membanggakan diri."],
+   "props": [{"icon": "quran", "x": 540, "y": 1180, "size": 380, "at": 0, "until": 1},
+             {"icon": "ayat", "ref": "31:18", "words": [4, 16], "tr": "dan janganlah berjalan di bumi dengan angkuh. Sungguh, Allah tidak menyukai orang-orang yang sombong dan membanggakan diri", "x": 540, "y": 1190, "at": 1}]},
+  {"say": ["Tenang itu bukan dari *dilihat* orang.",
+           "Tapi dari merasa *cukup* di hadapan Allah.",
+           "Kamu tim pamer, atau tim tenang?"],
+   "props": [{"icon": "heart", "x": 540, "y": 1180, "size": 380, "at": 0, "until": 2},
+             {"icon": "chat", "x": 540, "y": 1180, "size": 380, "at": 2}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Tulis jawabanmu di komentar"}
+ ]
+}

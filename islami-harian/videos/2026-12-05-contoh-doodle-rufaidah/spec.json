@@ -1,0 +1,19 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Iapetus", "theme": "doodle", "label": "KISAH TOKOH", "music_seed": 1,
+ "thumb": {"headline": "Perawat *pertama* dalam Islam, kamu *kenal?*", "sub": "Kisah Rufaidah al-Aslamiyah", "icon": "hand_heart", "tag": "Kisah Tokoh"},
+ "scenes": [
+  {"say": ["Siapa yang merawat sahabat yang *terluka*, di zaman Nabi?",
+           "Namanya jarang sekali disebut."],
+   "props": [{"icon": "question", "x": 760, "y": 1160, "size": 340, "at": 0}],
+   "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 300, "y": 1640, "at": 0}]},
+  {"say": ["Dia *Rufaidah al-Aslamiyah*, perempuan dari Madinah.",
+           "Ia membuka tenda perawatan di Masjid Nabawi."],
+   "props": [{"icon": "mosque", "x": 760, "y": 1170, "size": 380, "at": 1}],
+   "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 300, "y": 1640, "at": 0}]},
+  {"say": ["Saat Perang Khandaq, sahabat yang terluka dirawat di tendanya.",
+           "Ia dikenang sebagai *perawat pertama* dalam Islam. Kamu baru dengar namanya?"],
+   "props": [{"icon": "hand_heart", "x": 760, "y": 1170, "size": 360, "at": 0}],
+   "chars": [{"id": "a", "pose": "point", "face": "smile", "x": 300, "y": 1640, "at": 0, "poses": [{"at": 1, "pose": "thumbs"}]}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Follow untuk kisah tokoh berikutnya"}
+ ]
+}

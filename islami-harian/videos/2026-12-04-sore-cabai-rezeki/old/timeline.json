@@ -1,0 +1,249 @@
+{
+ "engine": "Gemini gemini-3.8-flash-tts / Bodi (cached take)",
+ "duration": 81,
+ "frames": 2430,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "timeline": [
+  [
+   {
+    "show": "Harga cabai lagi naik, emak-emak pada *menjerit*.",
+    "start": 0.8999999999999999,
+    "end": 7.24,
+    "phr": [
+     [
+      0.8999999999999999,
+      3.7600000000000002
+     ],
+     [
+      3.7800000000000002,
+      7.24
+     ]
+    ]
+   },
+   {
+    "show": "Tapi ada satu hal, yang Allah *jamin* nggak akan pernah salah alamat.",
+    "start": 7.76,
+    "end": 17.720000000000002,
+    "phr": [
+     [
+      7.76,
+      10.42
+     ],
+     [
+      10.68,
+      17.720000000000002
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Wajar kalau kita khawatir, dapur harus tetap ngebul.",
+    "start": 18.16,
+    "end": 28.000000000000004,
+    "phr": [
+     [
+      18.16,
+      23.860000000000003
+     ],
+     [
+      25.080000000000002,
+      28.000000000000004
+     ]
+    ]
+   },
+   {
+    "show": "Tapi jangan sampai, *panik* bikin kita lupa, siapa pemberi *rezeki*.",
+    "start": 28.560000000000002,
+    "end": 33.02,
+    "phr": [
+     [
+      28.560000000000002,
+      30.000000000000004
+     ],
+     [
+      30.3,
+      31.6
+     ],
+     [
+      31.8,
+      33.02
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Allah berfirman di *QS.* *Hud* *ayat* *6:*",
+    "start": 34.09,
+    "end": 36.28,
+    "phr": [
+     [
+      34.09,
+      36.28
+     ]
+    ]
+   },
+   {
+    "show": "\"Dan tidak satu pun makhluk bergerak di bumi, melainkan semuanya *dijamin* *Allah* *rezekinya.*\"",
+    "start": 36.86,
+    "end": 41.96,
+    "phr": [
+     [
+      36.86,
+      39.46
+     ],
+     [
+      39.74,
+      41.96
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Bahkan di *QS.* *Ibrahim* *ayat* *7,* Allah berjanji:",
+    "start": 42.82,
+    "end": 45.96,
+    "phr": [
+     [
+      42.82,
+      45.96
+     ]
+    ]
+   },
+   {
+    "show": "\"Sesungguhnya jika kamu *bersyukur,* niscaya Aku akan *menambah* (nikmat) kepadamu.\"",
+    "start": 46.660000000000004,
+    "end": 51.32,
+    "phr": [
+     [
+      46.660000000000004,
+      48.88
+     ],
+     [
+      49.2,
+      51.32
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Dan buat yang sengaja *menimbun*, biar harga makin naik, hati-hati.",
+    "start": 52.300000000000004,
+    "end": 56.220000000000006,
+    "phr": [
+     [
+      52.300000000000004,
+      54.080000000000005
+     ],
+     [
+      54.260000000000005,
+      55.24
+     ],
+     [
+      55.74,
+      56.220000000000006
+     ]
+    ]
+   },
+   {
+    "show": "Rasulullah bersabda, tidak ada yang menimbun, kecuali orang yang *berdosa*.",
+    "start": 56.720000000000006,
+    "end": 61.32,
+    "phr": [
+     [
+      56.720000000000006,
+      57.900000000000006
+     ],
+     [
+      58.440000000000005,
+      59.660000000000004
+     ],
+     [
+      59.92,
+      61.32
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Jadi, tetap ikhtiar, belanja secukupnya, dan *syukuri* yang ada.",
+    "start": 62.1,
+    "end": 66.42,
+    "phr": [
+     [
+      62.1,
+      62.480000000000004
+     ],
+     [
+      62.78,
+      63.580000000000005
+     ],
+     [
+      63.92,
+      65.08
+     ],
+     [
+      65.24,
+      66.42
+     ]
+    ]
+   },
+   {
+    "show": "Insya Allah, rezeki kita nggak akan *tertukar*.",
+    "start": 66.96,
+    "end": 69.1,
+    "phr": [
+     [
+      66.96,
+      67.44
+     ],
+     [
+      67.72,
+      69.1
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Harga cabai di daerahmu sekarang berapa? Tulis di *komentar* ya.",
+    "start": 69.97999999999999,
+    "end": 73.02,
+    "phr": [
+     [
+      69.97999999999999,
+      71.61999999999999
+     ],
+     [
+      72.25999999999999,
+      73.02
+     ]
+    ]
+   },
+   {
+    "show": "Dan *bagikan* ke emak-emak yang lagi pusing belanja.",
+    "start": 73.6,
+    "end": 75.92,
+    "phr": [
+     [
+      73.6,
+      75.92
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 76.33608333333333,
+    "end": 76.33608333333333
+   }
+  ]
+ ]
+}

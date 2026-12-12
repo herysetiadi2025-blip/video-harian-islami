@@ -1,0 +1,22 @@
+{
+ "brand": "Belajar Sejarah Islam",
+ "voice": "Orus",
+ "theme": "papercut",
+ "palette": "emerald",
+ "music_seed": 2,
+ "pillar": "seri bersambung (teaser)",
+ "thumb": {"headline": "Kota paling *terang* di Eropa, kenapa *runtuh?*", "sub": "Seri Andalusia, bagian 1", "icon": "bulb", "pose": "think", "face": "smile", "tag": "Seri Andalusia"},
+ "scenes": [
+  {"say": ["Kenapa kota paling *terang* di Eropa, justru *runtuh?*",
+           "Seribu tahun lalu, jalanan Cordoba sudah diterangi *lampu*, saat kota lain masih gelap."],
+   "props": [{"icon": "question", "x": 560, "y": 1030, "size": 340, "at": 0, "until": 1},
+             {"icon": "bulb", "x": 560, "y": 1030, "size": 360, "at": "lampu"}],
+   "chars": []},
+  {"say": ["Ternyata, yang meruntuhkannya bukan musuh dari luar, tapi *perpecahan* dari dalam.",
+           {"say": "Kisah lengkapnya, besok jam enam tiga puluh sore.", "show": "Kisah lengkapnya, besok jam *18.30*."}],
+   "props": [{"icon": "people", "x": 560, "y": 1040, "size": 380, "at": 0, "shake": true},
+             {"icon": "clock", "x": 860, "y": 960, "size": 190, "at": 1}],
+   "chars": []},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Seri Andalusia, bagian 1 besok"}
+ ]
+}

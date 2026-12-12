@@ -1,0 +1,111 @@
+{
+  "brand": "Belajar Sejarah Islam",
+  "voice": "Bodi",
+  "scenes": [
+    {
+      "say": [
+        "Ada satu kebiasaan yang kelihatannya *sepele*.",
+        {"say": "Tapi Al Quran menyebut pelakunya, saudara setan.", "show": "Tapi Al-Qur'an menyebut pelakunya *saudara* *setan.*"},
+        "Dan mungkin, kamu melakukannya *setiap* *hari.*"
+      ],
+      "props": [
+        {"icon": "question", "x": 540, "y": 960, "size": 320, "at": 0},
+        {"icon": "warning", "x": 830, "y": 900, "size": 170, "at": "setan", "shake": true}
+      ],
+      "chars": [
+        {"id": "a", "x": 300, "pose": "think", "face": "smile", "poses": [{"at": "setan", "pose": "shrug", "face": "shock"}]},
+        {"id": "b", "x": 800, "scale": 0.8, "at": 2, "pose": "point", "flip": true, "face": "happy"}
+      ]
+    },
+    {
+      "say": [
+        {"say": "Lagi viral, sisa makan bergizi gratis di sekolah menumpuk.", "show": "Lagi viral: sisa *makan* *bergizi* *gratis* di sekolah menumpuk."},
+        "Bahkan, ada yang sampai *dibuang.*"
+      ],
+      "props": [
+        {"icon": "plate", "x": 360, "y": 1000, "size": 320, "at": 0},
+        {"icon": "plate", "x": 520, "y": 1080, "size": 260, "at": 0, "delay": 0.4},
+        {"icon": "trash", "x": 790, "y": 1040, "size": 300, "at": "dibuang"}
+      ],
+      "chars": [
+        {"id": "a", "x": 300, "pose": "idle", "face": "sad"}
+      ]
+    },
+    {
+      "say": [
+        {"say": "Allah berfirman dalam surat Al Isra, ayat dua puluh tujuh.", "show": "Allah berfirman dalam *QS.* *Al-Isra'* *ayat* *27:*"},
+        "Sesungguhnya para *pemboros* itu adalah *saudara* *setan.*"
+      ],
+      "props": [
+        {"icon": "rays", "x": 600, "y": 1000, "size": 620, "at": 0, "float": false},
+        {"icon": "quran", "x": 600, "y": 1060, "size": 320, "at": 0, "delay": 0.2}
+      ],
+      "chars": [
+        {"id": "a", "x": 230, "pose": "explain", "talk": true, "scale": 0.85}
+      ]
+    },
+    {
+      "say": [
+        {"say": "Di surat Al Araf, ayat tiga puluh satu, Allah juga berpesan.", "show": "Di *QS.* *Al-A'raf* *ayat* *31,* Allah juga berpesan:"},
+        "Makan dan minumlah, tapi *jangan* *berlebihan.*"
+      ],
+      "props": [
+        {"icon": "card", "num": 1, "label": "Makan", "x": 330, "y": 930, "at": "Makan"},
+        {"icon": "card", "num": 2, "label": "Minum", "x": 750, "y": 930, "at": "minumlah"},
+        {"icon": "warning", "x": 540, "y": 1200, "size": 190, "at": "jangan", "shake": true}
+      ],
+      "chars": [
+        {"id": "a", "x": 230, "pose": "explain", "talk": true, "scale": 0.85},
+        {"id": "c", "x": 860, "scale": 0.75, "pose": "idle", "at": 1, "poses": [{"at": "jangan", "pose": "shrug", "face": "shock"}]}
+      ]
+    },
+    {
+      "say": [
+        "Rasulullah bahkan menyuruh kita *memungut* suapan yang jatuh, lalu memakannya.",
+        "Kenapa?",
+        "Karena kita tidak tahu, di bagian mana makanan itu ada *keberkahannya.*"
+      ],
+      "props": [
+        {"icon": "plate", "x": 540, "y": 1000, "size": 330, "at": 0},
+        {"icon": "question", "x": 860, "y": 820, "size": 150, "at": 1},
+        {"icon": "heart", "x": 700, "y": 860, "size": 150, "at": "keberkahannya"},
+        {"icon": "text", "text": "(HR. Muslim no. 2033)", "fs": 50, "color": 2, "x": 650, "y": 1230, "at": 2, "float": false}
+      ],
+      "chars": [
+        {"id": "a", "x": 230, "pose": "explain", "talk": true, "scale": 0.85, "poses": [{"at": 2, "pose": "cheer", "face": "happy"}]}
+      ]
+    },
+    {
+      "say": [
+        "Jadi, mulai dari diri *sendiri.*",
+        "Satu, ambil *secukupnya.*",
+        "Dua, *habiskan* yang ada di piring.",
+        "Tiga, kalau berlebih, *bagikan* sebelum basi."
+      ],
+      "props": [
+        {"icon": "card", "num": 1, "label": "Ambil secukupnya", "w": 310, "h": 260, "x": 190, "y": 1020, "at": 1},
+        {"icon": "card", "num": 2, "label": "Habiskan", "w": 310, "h": 260, "x": 540, "y": 1020, "at": 2},
+        {"icon": "card", "num": 3, "label": "Bagikan", "w": 310, "h": 260, "x": 890, "y": 1020, "at": 3}
+      ],
+      "chars": [
+        {"id": "a", "x": 540, "pose": "explain", "talk": true, "scale": 0.8, "poses": [{"at": 3, "pose": "cheer", "face": "happy"}]}
+      ]
+    },
+    {
+      "say": [
+        "Karena di luar sana, masih banyak saudara kita yang *menahan* *lapar.*",
+        "Yuk, *bagikan* video ini, biar makin banyak yang sadar."
+      ],
+      "props": [
+        {"icon": "people", "x": 540, "y": 980, "size": 380, "at": 0},
+        {"icon": "heart", "x": 800, "y": 820, "size": 140, "at": "bagikan"},
+        {"icon": "heart", "x": 290, "y": 860, "size": 110, "at": "bagikan", "delay": 0.25}
+      ],
+      "chars": [
+        {"id": "a", "x": 300, "scale": 0.85, "pose": "idle", "face": "sad", "poses": [{"at": 1, "pose": "wave", "face": "happy"}]},
+        {"id": "d", "x": 800, "scale": 0.7, "pose": "cheer", "face": "happy", "at": 1}
+      ]
+    },
+    {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Follow buat kajian tiap pagi"}
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "date": "Rabu, 2 Desember 2026",
+  "brand": "KAJIAN HARIAN",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "LAGI VIRAL",
+      "title": ["MAKANAN", "DIBUANG?"],
+      "sub": "Sisa makan bergizi gratis menumpuk di sekolah",
+      "voice": [
+        "Lagi viral nih.",
+        "Sisa makan bergizi gratis di sekolah menumpuk, bahkan sampai dibuang.",
+        "Padahal dalam Islam, membuang makanan itu bukan perkara sepele."
+      ]
+    },
+    {
+      "type": "quote",
+      "label": "QS. Al-Isra' : 27",
+      "quote": "Sesungguhnya para pemboros itu adalah saudara setan.",
+      "hl": ["pemboros", "saudara", "setan."],
+      "voice": [
+        "Allah berfirman dalam surat Al Isra, ayat dua puluh tujuh.",
+        "Sesungguhnya para pemboros itu, adalah saudara setan."
+      ]
+    },
+    {
+      "type": "quote",
+      "label": "QS. Al-A'raf : 31",
+      "quote": "Makan dan minumlah, tetapi jangan berlebih-lebihan.",
+      "hl": ["jangan", "berlebih-lebihan."],
+      "voice": [
+        "Di surat Al Araf, ayat tiga puluh satu, Allah juga berpesan.",
+        "Makan dan minumlah, tetapi jangan berlebih lebihan."
+      ]
+    },
+    {
+      "type": "quote",
+      "label": "HR. Muslim no. 2033",
+      "kicker": "Suapan jatuh? Ambil, bersihkan, makan.",
+      "quote": "Kalian tidak tahu di bagian mana makanan itu ada keberkahannya.",
+      "hl": ["keberkahannya."],
+      "voice": [
+        "Rasulullah bahkan menyuruh kita memungut suapan yang jatuh, membersihkannya, lalu memakannya.",
+        "Kata beliau, kalian tidak tahu, di bagian mana makanan itu ada keberkahannya."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "MULAI DARI DIRI SENDIRI",
+      "items": ["Ambil secukupnya", "Habiskan yang di piring", "Berlebih? Bagikan sebelum basi"],
+      "voice": [
+        "Jadi, mulai dari diri sendiri.",
+        "Satu, ambil secukupnya.",
+        "Dua, habiskan yang ada di piring.",
+        "Tiga, kalau berlebih, bagikan sebelum basi."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": ["Syukuri", "setiap suapan."],
+      "button": "BAGIKAN KE TEMANMU",
+      "voice": [
+        "Karena di luar sana, masih banyak saudara kita yang menahan lapar.",
+        "Bagikan video ini, biar makin banyak yang sadar."
+      ]
+    }
+  ]
+}

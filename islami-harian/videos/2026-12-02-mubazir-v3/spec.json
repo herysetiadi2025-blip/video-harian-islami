@@ -1,0 +1,363 @@
+{
+ "brand": "Belajar Sejarah Islam",
+ "voice": "Bodi",
+ "scenes": [
+  {
+   "say": [
+    "Ada satu kebiasaan yang kelihatannya *sepele*.",
+    {
+     "say": "Tapi Al Quran menyebut pelakunya, saudara setan.",
+     "show": "Tapi Al-Qur'an menyebut pelakunya *saudara* *setan.*"
+    }
+   ],
+   "props": [
+    {
+     "icon": "question",
+     "x": 600,
+     "y": 1030,
+     "size": 300,
+     "at": 0
+    },
+    {
+     "icon": "warning",
+     "x": 820,
+     "y": 880,
+     "size": 150,
+     "at": "setan",
+     "shake": true
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 250,
+     "pose": "think",
+     "poses": [
+      {
+       "at": "setan",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    "Dan bisa jadi, kamu melakukannya *setiap* *hari.*"
+   ],
+   "props": [
+    {
+     "icon": "clock",
+     "x": 600,
+     "y": 1040,
+     "size": 300,
+     "at": 0
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 250,
+     "pose": "point",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "say": "Lagi viral, sisa makan bergizi gratis di sekolah menumpuk.",
+     "show": "Lagi viral: sisa *makan* *bergizi* *gratis* di sekolah menumpuk."
+    },
+    "Bahkan, ada yang sampai *dibuang.*"
+   ],
+   "props": [
+    {
+     "icon": "school",
+     "x": 540,
+     "y": 1000,
+     "size": 330,
+     "at": 0
+    },
+    {
+     "icon": "trash",
+     "x": 800,
+     "y": 1170,
+     "size": 190,
+     "at": "dibuang"
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 230,
+     "pose": "sad",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "say": "Padahal Allah berfirman dalam surat Al Isra, ayat dua puluh tujuh.",
+     "show": "Padahal Allah berfirman dalam *QS.* *Al-Isra'* *ayat* *27:*"
+    },
+    "Sesungguhnya para *pemboros* itu adalah *saudara* *setan.*"
+   ],
+   "props": [
+    {
+     "icon": "rays",
+     "x": 560,
+     "y": 1000,
+     "size": 560,
+     "at": 0,
+     "float": false
+    },
+    {
+     "icon": "quran",
+     "x": 560,
+     "y": 1050,
+     "size": 300,
+     "at": 0,
+     "delay": 0.2
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 230,
+     "pose": "explain",
+     "talk": true,
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "say": "Di surat Al Araf, ayat tiga puluh satu, Allah juga berpesan.",
+     "show": "Di *QS.* *Al-A'raf* *ayat* *31,* Allah juga berpesan:"
+    },
+    "Makan dan minumlah, tapi *jangan* *berlebihan.*"
+   ],
+   "props": [
+    {
+     "icon": "bowl",
+     "x": 460,
+     "y": 1030,
+     "size": 250,
+     "at": 0
+    },
+    {
+     "icon": "check",
+     "x": 700,
+     "y": 950,
+     "size": 130,
+     "at": "minumlah"
+    },
+    {
+     "icon": "cross",
+     "x": 700,
+     "y": 1140,
+     "size": 130,
+     "at": "jangan",
+     "shake": true
+    }
+   ],
+   "chars": [
+    {
+     "id": "b",
+     "x": 860,
+     "pose": "hips",
+     "flip": true,
+     "poses": [
+      {
+       "at": "jangan",
+       "pose": "crossed",
+       "face": "sad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    "Rasulullah bahkan menyuruh kita memungut suapan yang *jatuh*, lalu memakannya.",
+    "Kenapa?"
+   ],
+   "props": [
+    {
+     "icon": "plate",
+     "x": 600,
+     "y": 1060,
+     "size": 320,
+     "at": 0
+    },
+    {
+     "icon": "question",
+     "x": 820,
+     "y": 880,
+     "size": 140,
+     "at": 1
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 230,
+     "pose": "explain",
+     "talk": true,
+     "scale": 0.9,
+     "poses": [
+      {
+       "at": 1,
+       "pose": "think"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    "Karena kita tidak tahu, di bagian mana makanan itu ada *keberkahannya.*"
+   ],
+   "props": [
+    {
+     "icon": "heart",
+     "x": 560,
+     "y": 1020,
+     "size": 260,
+     "at": 0,
+     "delay": 0.3
+    },
+    {
+     "icon": "text",
+     "text": "HR. Muslim no. 2033",
+     "fs": 50,
+     "color": 2,
+     "x": 640,
+     "y": 1290,
+     "at": 0,
+     "delay": 0.6,
+     "float": false
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 200,
+     "pose": "thumbs",
+     "face": "happy",
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "say": [
+    "Jadi, mulai dari diri *sendiri.*",
+    "Ambil *secukupnya*, *habiskan*, dan kalau berlebih, *bagikan* sebelum basi."
+   ],
+   "props": [
+    {
+     "icon": "card",
+     "num": 1,
+     "label": "Ambil secukupnya",
+     "w": 300,
+     "h": 250,
+     "x": 200,
+     "y": 990,
+     "at": "secukupnya"
+    },
+    {
+     "icon": "card",
+     "num": 2,
+     "label": "Habiskan",
+     "w": 300,
+     "h": 250,
+     "x": 540,
+     "y": 990,
+     "at": "habiskan"
+    },
+    {
+     "icon": "card",
+     "num": 3,
+     "label": "Bagikan",
+     "w": 300,
+     "h": 250,
+     "x": 880,
+     "y": 990,
+     "at": "bagikan"
+    }
+   ],
+   "stage": false,
+   "chars": [
+    {
+     "id": "c",
+     "x": 540,
+     "pose": "explain",
+     "talk": true,
+     "scale": 0.8,
+     "poses": [
+      {
+       "at": "bagikan",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    "Karena di luar sana, masih banyak saudara kita yang *menahan* *lapar.*",
+    "Yuk, *bagikan* video ini, biar makin banyak yang sadar."
+   ],
+   "props": [
+    {
+     "icon": "people",
+     "x": 560,
+     "y": 1030,
+     "size": 330,
+     "at": 0
+    },
+    {
+     "icon": "share",
+     "x": 820,
+     "y": 870,
+     "size": 140,
+     "at": "bagikan"
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "x": 230,
+     "scale": 0.9,
+     "pose": "sad",
+     "face": "sad",
+     "poses": [
+      {
+       "at": 1,
+       "pose": "wave",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "thanks": "Terima kasih telah menyimak",
+   "cta": "Follow buat kajian tiap pagi"
+  }
+ ],
+ "thumb": {
+  "headline": "Kebiasaan sepele ini bikin kamu jadi *saudara* *setan?*",
+  "sub": "Banyak yang nggak sadar melakukannya tiap hari",
+  "icon": "plate",
+  "pose": "shock",
+  "face": "shock",
+  "tag": "QS. Al-Isra' : 27"
+ }
+}

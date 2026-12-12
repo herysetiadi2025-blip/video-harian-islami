@@ -1,0 +1,253 @@
+{
+ "engine": "Gemini cached / Bodi (per scene)",
+ "duration": 69,
+ "frames": 2070,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "timeline": [
+  [
+   {
+    "show": "Harga cabai lagi naik, emak-emak pada *menjerit*.",
+    "start": 0.6,
+    "end": 2.8200000000000003,
+    "phr": [
+     [
+      0.6,
+      1.58
+     ],
+     [
+      1.8399999999999999,
+      2.8200000000000003
+     ]
+    ]
+   },
+   {
+    "show": "Tapi ada satu hal, yang Allah *jamin* nggak akan pernah salah alamat.",
+    "start": 3.5,
+    "end": 7.300041666666666,
+    "phr": [
+     [
+      3.5,
+      4.359999999999999
+     ],
+     [
+      4.659999999999999,
+      7.300041666666666
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Wajar kalau kita khawatir, dapur harus tetap ngebul.",
+    "start": 7.900041666666666,
+    "end": 11.840041666666666,
+    "phr": [
+     [
+      7.900041666666666,
+      9.740041666666666
+     ],
+     [
+      10.200041666666666,
+      11.840041666666666
+     ]
+    ]
+   },
+   {
+    "show": "Tapi jangan sampai, *panik* bikin kita lupa, siapa pemberi *rezeki*.",
+    "start": 12.540041666666665,
+    "end": 17.458000000000002,
+    "phr": [
+     [
+      12.540041666666665,
+      14.160041666666666
+     ],
+     [
+      14.520041666666666,
+      15.640041666666665
+     ],
+     [
+      16.200041666666667,
+      17.458041666666666
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Allah berfirman di *QS.* *Hud* *ayat* *6:*",
+    "start": 18.058000000000003,
+    "end": 21.038000000000004,
+    "phr": [
+     [
+      18.058000000000003,
+      21.038000000000004
+     ]
+    ]
+   },
+   {
+    "show": "\"Dan tidak satu pun makhluk bergerak di bumi, melainkan semuanya *dijamin* *Allah* *rezekinya.*\"",
+    "start": 21.938000000000002,
+    "end": 27.697875000000003,
+    "phr": [
+     [
+      21.938000000000002,
+      24.418000000000003
+     ],
+     [
+      24.778000000000002,
+      27.697875000000003
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Bahkan di *QS.* *Ibrahim* *ayat* *7,* Allah berjanji:",
+    "start": 28.297875000000005,
+    "end": 31.617875000000005,
+    "phr": [
+     [
+      28.297875000000005,
+      30.617875000000005
+     ],
+     [
+      30.857875000000003,
+      31.617875000000005
+     ]
+    ]
+   },
+   {
+    "show": "\"Sesungguhnya jika kamu *bersyukur,* niscaya Aku akan *menambah* (nikmat) kepadamu.\"",
+    "start": 33.2,
+    "end": 37.92383333333334,
+    "phr": [
+     [
+      33.2,
+      35.17787500000001
+     ],
+     [
+      35.577875000000006,
+      37.92383333333334
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Dan buat yang sengaja *menimbun*, biar harga makin naik, hati-hati.",
+    "start": 38.52383333333334,
+    "end": 42.52383333333334,
+    "phr": [
+     [
+      38.52383333333334,
+      40.123833333333344
+     ],
+     [
+      40.28383333333334,
+      41.543833333333346
+     ],
+     [
+      42.083833333333345,
+      42.52383333333334
+     ]
+    ]
+   },
+   {
+    "show": "Rasulullah bersabda, tidak ada yang menimbun, kecuali orang yang *berdosa*.",
+    "start": 43.303833333333344,
+    "end": 48.024666666666675,
+    "phr": [
+     [
+      43.303833333333344,
+      44.363833333333346
+     ],
+     [
+      45.083833333333345,
+      46.34383333333334
+     ],
+     [
+      46.66383333333334,
+      48.02462500000001
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Jadi, tetap ikhtiar, belanja secukupnya, dan *syukuri* yang ada.",
+    "start": 48.62466666666668,
+    "end": 53.14466666666668,
+    "phr": [
+     [
+      48.62466666666668,
+      50.22466666666668
+     ],
+     [
+      50.344666666666676,
+      51.62466666666668
+     ],
+     [
+      51.844666666666676,
+      52.28466666666667
+     ],
+     [
+      52.36466666666668,
+      53.14466666666667
+     ]
+    ]
+   },
+   {
+    "show": "Insya Allah, rezeki kita nggak akan *tertukar*.",
+    "start": 53.564666666666675,
+    "end": 56.23087500000001,
+    "phr": [
+     [
+      53.564666666666675,
+      54.18466666666667
+     ],
+     [
+      54.44466666666668,
+      56.230875000000005
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Harga cabai di daerahmu sekarang berapa? Tulis di *komentar* ya.",
+    "start": 56.83087500000001,
+    "end": 60.31087500000001,
+    "phr": [
+     [
+      56.83087500000001,
+      58.83087500000001
+     ],
+     [
+      59.430875000000015,
+      60.31087500000001
+     ]
+    ]
+   },
+   {
+    "show": "Dan *bagikan* ke emak-emak yang lagi pusing belanja.",
+    "start": 61.05087500000001,
+    "end": 63.713875000000016,
+    "phr": [
+     [
+      61.05087500000001,
+      63.71387500000001
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 64.11387500000001,
+    "end": 64.11387500000001
+   }
+  ]
+ ]
+}

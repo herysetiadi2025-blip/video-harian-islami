@@ -1,0 +1,120 @@
+{
+ "engine": "Gemini gemini-3.8-flash-lite-tts / Bodi (per scene)",
+ "duration": 32,
+ "frames": 960,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "timeline": [
+  [
+   {
+    "show": "Kenapa makin sering *pamer*, hati malah makin *gelisah?*",
+    "start": 0.6,
+    "end": 3.7800000000000002,
+    "phr": [
+     [
+      0.6,
+      2.24
+     ],
+     [
+      2.42,
+      3.7800000000000002
+     ]
+    ]
+   },
+   {
+    "show": "Karena pujian cepat habis, besok harus pamer lagi.",
+    "start": 4.42,
+    "end": 7.603583333333333,
+    "phr": [
+     [
+      4.42,
+      5.9399999999999995
+     ],
+     [
+      6.28,
+      7.603583333333333
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Padahal Al-Qur'an sudah mengingatkannya.",
+    "start": 8.303583333333332,
+    "end": 10.243583333333332,
+    "phr": [
+     [
+      8.303583333333332,
+      10.243583333333332
+     ]
+    ]
+   },
+   {
+    "show": "Dan janganlah berjalan di bumi dengan *angkuh.* Sungguh, Allah tidak menyukai orang yang sombong dan membanggakan diri.",
+    "start": 10.903583333333332,
+    "end": 18.27091666666667,
+    "phr": [
+     [
+      10.903583333333332,
+      13.483583333333332
+     ],
+     [
+      14.083583333333332,
+      14.463583333333332
+     ],
+     [
+      14.763583333333331,
+      18.27091666666667
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Tenang itu bukan dari *dilihat* orang.",
+    "start": 18.87091666666667,
+    "end": 21.21091666666667,
+    "phr": [
+     [
+      18.87091666666667,
+      21.21091666666667
+     ]
+    ]
+   },
+   {
+    "show": "Tapi dari merasa *cukup* di hadapan Allah.",
+    "start": 21.75091666666667,
+    "end": 24.290916666666668,
+    "phr": [
+     [
+      21.75091666666667,
+      24.290916666666668
+     ]
+    ]
+   },
+   {
+    "show": "Kamu tim pamer, atau tim tenang?",
+    "start": 25.110916666666668,
+    "end": 27.54954166666667,
+    "phr": [
+     [
+      25.110916666666668,
+      26.27091666666667
+     ],
+     [
+      26.77091666666667,
+      27.54954166666667
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 27.949541666666665,
+    "end": 27.949541666666665
+   }
+  ]
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "engine": "Gemini gemini-3.8-flash-tts / Bodi (cached take)",
+ "duration": 68,
+ "frames": 2040,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "timeline": [
+  [
+   {
+    "show": "Ada satu jalan yang kata Rasulullah, bisa mengantarkan kamu ke *surga*.",
+    "start": 0.6,
+    "end": 5.3999999999999995,
+    "phr": [
+     [
+      0.6,
+      3.12
+     ],
+     [
+      3.5,
+      5.3999999999999995
+     ]
+    ]
+   },
+   {
+    "show": "Tapi kemarin, banyak yang justru *kabur* dari jalan itu.",
+    "start": 6.3999999999999995,
+    "end": 10.34,
+    "phr": [
+     [
+      6.3999999999999995,
+      7.88
+     ],
+     [
+      8.32,
+      10.34
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Tanggal 2 Desember, ramai disebut *Hari* *Bolos* *Sekolah* *Nasional.*",
+    "start": 11.959999999999999,
+    "end": 16.2,
+    "phr": [
+     [
+      11.959999999999999,
+      13.08
+     ],
+     [
+      13.38,
+      16.2
+     ]
+    ]
+   },
+   {
+    "show": "Padahal, itu cuma tren *meme* dari luar negeri.",
+    "start": 17.32,
+    "end": 19.880000000000003,
+    "phr": [
+     [
+      17.32,
+      17.860000000000003
+     ],
+     [
+      18.12,
+      19.880000000000003
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Nah, jalan yang dimaksud tadi adalah *menuntut* *ilmu*.",
+    "start": 21.1,
+    "end": 24.8,
+    "phr": [
+     [
+      21.1,
+      21.360000000000003
+     ],
+     [
+      21.720000000000002,
+      24.8
+     ]
+    ]
+   },
+   {
+    "show": "Siapa yang menempuh jalan untuk mencari ilmu, Allah mudahkan baginya *jalan* *menuju* *surga*.",
+    "start": 25.500000000000004,
+    "end": 30.48,
+    "phr": [
+     [
+      25.500000000000004,
+      27.8
+     ],
+     [
+      28.080000000000002,
+      30.48
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Bahkan, menuntut ilmu itu *wajib*, bagi setiap muslim.",
+    "start": 31.48,
+    "end": 34.940000000000005,
+    "phr": [
+     [
+      31.48,
+      32.1
+     ],
+     [
+      32.26,
+      33.4
+     ],
+     [
+      33.96,
+      34.940000000000005
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Dan Allah berjanji di *QS.* *Al-Mujadilah* *ayat* *11:*",
+    "start": 36.2,
+    "end": 39.78,
+    "phr": [
+     [
+      36.2,
+      39.78
+     ]
+    ]
+   },
+   {
+    "show": "Niscaya Allah akan *mengangkat* derajat orang-orang yang beriman di antaramu, dan orang-orang yang diberi *ilmu*, beberapa derajat.",
+    "start": 40.940000000000005,
+    "end": 48.2,
+    "phr": [
+     [
+      40.940000000000005,
+      44.760000000000005
+     ],
+     [
+      45.32,
+      46.84
+     ],
+     [
+      47.400000000000006,
+      48.2
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Jadi, *sekolah* itu bukan sekadar absen dan PR.",
+    "start": 49.68,
+    "end": 52.52,
+    "phr": [
+     [
+      49.68,
+      50.24
+     ],
+     [
+      50.38,
+      52.52
+     ]
+    ]
+   },
+   {
+    "show": "Niatkan karena Allah, biar *capeknya* jadi *pahala*.",
+    "start": 53.2,
+    "end": 56.0,
+    "phr": [
+     [
+      53.2,
+      54.24
+     ],
+     [
+      54.68,
+      56.0
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Kamu tim rajin, atau tim bolos? Tulis di *komentar* ya!",
+    "start": 57.04,
+    "end": 60.440000000000005,
+    "phr": [
+     [
+      57.04,
+      57.96
+     ],
+     [
+      58.18,
+      58.96
+     ],
+     [
+      59.620000000000005,
+      60.440000000000005
+     ]
+    ]
+   },
+   {
+    "show": "Dan *bagikan* ke temanmu yang lagi malas sekolah.",
+    "start": 61.300000000000004,
+    "end": 63.410000000000004,
+    "phr": [
+     [
+      61.300000000000004,
+      63.410000000000004
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 63.826375,
+    "end": 63.826375
+   }
+  ]
+ ]
+}

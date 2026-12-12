@@ -1,0 +1,249 @@
+{
+ "engine": "Gemini gemini-3.8-flash-tts / Bodi (cached take)",
+ "duration": 66,
+ "frames": 1980,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "timeline": [
+  [
+   {
+    "show": "Akhir tahun gini, semua orang pamer *rekap* setahun di HP-nya.",
+    "start": 0.62,
+    "end": 4.5,
+    "phr": [
+     [
+      0.62,
+      1.7200000000000002
+     ],
+     [
+      1.7599999999999998,
+      4.5
+     ]
+    ]
+   },
+   {
+    "show": "Tapi ada satu rekap lain, yang jauh lebih *detail*, dan nggak bisa kamu *hapus*.",
+    "start": 4.96,
+    "end": 9.74,
+    "phr": [
+     [
+      4.96,
+      6.76
+     ],
+     [
+      6.84,
+      8.42
+     ],
+     [
+      8.42,
+      9.74
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Rekap di aplikasi, cuma mencatat lagu yang kamu dengar.",
+    "start": 10.36,
+    "end": 13.54,
+    "phr": [
+     [
+      10.36,
+      11.54
+     ],
+     [
+      11.78,
+      13.54
+     ]
+    ]
+   },
+   {
+    "show": "Sedangkan rekap yang ini, mencatat *semua* yang kamu lakukan.",
+    "start": 14.06,
+    "end": 17.66,
+    "phr": [
+     [
+      14.06,
+      15.4
+     ],
+     [
+      15.62,
+      17.66
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Namanya, *catatan* *amal*.",
+    "start": 18.42,
+    "end": 20.48,
+    "phr": [
+     [
+      18.42,
+      18.98
+     ],
+     [
+      19.500000000000004,
+      20.48
+     ]
+    ]
+   },
+   {
+    "show": "Dan suatu hari nanti, kitab itu akan *dibuka* di depan kita.",
+    "start": 21.14,
+    "end": 24.62,
+    "phr": [
+     [
+      21.14,
+      22.180000000000003
+     ],
+     [
+      22.360000000000003,
+      24.62
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Allah gambarkan di *QS.* *Al-Kahfi* *ayat* *49:*",
+    "start": 25.680000000000003,
+    "end": 28.840000000000003,
+    "phr": [
+     [
+      25.680000000000003,
+      28.840000000000003
+     ]
+    ]
+   },
+   {
+    "show": "\"Betapa *celaka* kami, kitab apakah ini, tidak ada yang tertinggal, yang kecil dan yang besar, melainkan *tercatat* *semuanya.*\"",
+    "start": 29.500000000000004,
+    "end": 37.980000000000004,
+    "phr": [
+     [
+      29.500000000000004,
+      30.76
+     ],
+     [
+      31.12,
+      32.46
+     ],
+     [
+      32.96,
+      34.24
+     ],
+     [
+      34.36,
+      36.0
+     ],
+     [
+      36.32,
+      37.980000000000004
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Makanya Allah mengingatkan di *QS.* *Al-Hasyr* *ayat* *18:*",
+    "start": 38.72,
+    "end": 42.6,
+    "phr": [
+     [
+      38.72,
+      42.6
+     ]
+    ]
+   },
+   {
+    "show": "\"Hendaklah setiap orang *memperhatikan* apa yang telah diperbuatnya, untuk *hari* *esok.*\"",
+    "start": 43.160000000000004,
+    "end": 48.02,
+    "phr": [
+     [
+      43.160000000000004,
+      48.02
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Jadi sebelum tahun ini habis, coba cek rekap *amalmu* sendiri.",
+    "start": 48.7,
+    "end": 52.36,
+    "phr": [
+     [
+      48.7,
+      50.220000000000006
+     ],
+     [
+      50.580000000000005,
+      52.36
+     ]
+    ]
+   },
+   {
+    "show": "Masih ada waktu, buat *tobat*, dan menambah *kebaikan*.",
+    "start": 52.84,
+    "end": 55.46,
+    "phr": [
+     [
+      52.84,
+      53.32
+     ],
+     [
+      53.440000000000005,
+      54.28
+     ],
+     [
+      54.440000000000005,
+      55.46
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Kalau rekap amalmu dibuka hari ini, kamu sudah *siap*?",
+    "start": 56.120000000000005,
+    "end": 59.04,
+    "phr": [
+     [
+      56.120000000000005,
+      57.92
+     ],
+     [
+      58.400000000000006,
+      59.04
+     ]
+    ]
+   },
+   {
+    "show": "Tulis di *komentar*, dan *bagikan* ke temanmu.",
+    "start": 59.760000000000005,
+    "end": 61.57,
+    "phr": [
+     [
+      59.760000000000005,
+      60.440000000000005
+     ],
+     [
+      60.54,
+      61.57
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 61.995125,
+    "end": 61.995125
+   }
+  ]
+ ]
+}

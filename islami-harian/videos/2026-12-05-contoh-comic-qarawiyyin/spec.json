@@ -1,0 +1,94 @@
+{
+ "brand": "Belajar Sejarah Islam",
+ "voice": "Bodi",
+ "theme": "comic",
+ "label": "TAHUKAH KAMU?",
+ "music_seed": 5,
+ "thumb": {
+  "headline": "Kampus *tertua* di dunia, pendirinya *siapa?*",
+  "sub": "Tahukah Kamu?  •  Fes, Maroko",
+  "icon": "school",
+  "tag": "Tahukah Kamu?"
+ },
+ "scenes": [
+  {
+   "say": [
+    "Kampus *tertua* di dunia yang masih aktif, pendirinya *siapa?*",
+    "Bukan raja, bukan juga ilmuwan Eropa."
+   ],
+   "props": [
+    {
+     "icon": "school",
+     "x": 540,
+     "y": 1160,
+     "size": 440,
+     "at": 0
+    },
+    {
+     "icon": "burst",
+     "text": "BUKAN\nRAJA!",
+     "x": 820,
+     "y": 930,
+     "size": 320,
+     "at": 1,
+     "float": false
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "say": "Tahun delapan ratus lima puluh sembilan, di kota Fes, Maroko.",
+     "show": "Tahun *859*, di kota *Fes*, Maroko."
+    },
+    "Pendirinya seorang *perempuan*, Fatimah al-Fihri."
+   ],
+   "props": [
+    {
+     "icon": "mosque",
+     "x": 540,
+     "y": 1160,
+     "size": 440,
+     "at": 0,
+     "until": "perempuan"
+    },
+    {
+     "icon": "burst",
+     "text": "SEORANG\nPEREMPUAN!",
+     "x": 540,
+     "y": 1160,
+     "size": 560,
+     "at": "perempuan",
+     "float": false
+    }
+   ]
+  },
+  {
+   "say": [
+    "Biayanya dari *warisan* ayahnya, yang ia wakafkan untuk ilmu.",
+    "Baru tahu? Simpan, lalu kirim ke temanmu."
+   ],
+   "props": [
+    {
+     "icon": "hand_heart",
+     "x": 330,
+     "y": 1150,
+     "size": 320,
+     "at": "warisan"
+    },
+    {
+     "icon": "book",
+     "x": 750,
+     "y": 1160,
+     "size": 340,
+     "at": "ilmu"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "thanks": "Terima kasih telah menyimak",
+   "cta": "Follow untuk fakta berikutnya"
+  }
+ ]
+}

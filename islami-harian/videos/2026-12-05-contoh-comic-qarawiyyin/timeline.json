@@ -1,0 +1,121 @@
+{
+ "engine": "Gemini gemini (cached) / Bodi (per scene)",
+ "duration": 29,
+ "frames": 870,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "timeline": [
+  [
+   {
+    "show": "Kampus *tertua* di dunia yang masih aktif, pendirinya *siapa?*",
+    "start": 0.6,
+    "end": 4.06,
+    "phr": [
+     [
+      0.6,
+      3.02
+     ],
+     [
+      3.3600000000000003,
+      4.06
+     ]
+    ]
+   },
+   {
+    "show": "Bukan raja, bukan juga ilmuwan Eropa.",
+    "start": 4.779999999999999,
+    "end": 6.93025,
+    "phr": [
+     [
+      4.779999999999999,
+      6.68
+     ],
+     [
+      6.76,
+      6.930249999999999
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Tahun *859*, di kota *Fes*, Maroko.",
+    "start": 7.53025,
+    "end": 11.75025,
+    "phr": [
+     [
+      7.53025,
+      9.65025
+     ],
+     [
+      10.17025,
+      11.13025
+     ],
+     [
+      11.33025,
+      11.75025
+     ]
+    ]
+   },
+   {
+    "show": "Pendirinya seorang *perempuan*, Fatimah al-Fihri.",
+    "start": 12.43025,
+    "end": 15.936333333333332,
+    "phr": [
+     [
+      12.43025,
+      14.01025
+     ],
+     [
+      14.470249999999998,
+      15.936333333333332
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Biayanya dari *warisan* ayahnya, yang ia wakafkan untuk ilmu.",
+    "start": 16.53633333333333,
+    "end": 21.056333333333335,
+    "phr": [
+     [
+      16.53633333333333,
+      18.676333333333332
+     ],
+     [
+      18.916333333333334,
+      21.056333333333335
+     ]
+    ]
+   },
+   {
+    "show": "Baru tahu? Simpan, lalu kirim ke temanmu.",
+    "start": 21.696333333333335,
+    "end": 24.162083333333335,
+    "phr": [
+     [
+      21.696333333333335,
+      22.076333333333334
+     ],
+     [
+      22.536333333333335,
+      23.016333333333336
+     ],
+     [
+      23.156333333333336,
+      24.162083333333335
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 24.562083333333334,
+    "end": 24.562083333333334
+   }
+  ]
+ ]
+}
