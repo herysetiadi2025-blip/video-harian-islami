@@ -1,0 +1,16 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Bodi", "theme": "parallax", "style3d": "infographic", "character": "rahman",
+ "show_chars": true, "label": "HIKMAH PAGI", "music_seed": 5, "pillar": "Hikmah Pagi: kuliner Indonesia terbaik dunia",
+ "thumb": {"headline": "Kuliner kita *terbaik* dunia, tapi ada *syaratnya*", "sub": "Hikmah Pagi  •  QS. Al-Baqarah: 168", "icon": "home", "tag": "Hikmah Pagi", "pose": "think"},
+ "scenes": [
+  {"say": ["Enam kota di Indonesia baru saja masuk daftar kuliner *terbaik* dunia."], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Rendang, sate, soto, semuanya bikin lidah dunia *jatuh cinta*."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Tapi ada satu syarat makanan yang Allah *tekankan*."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Bukan cuma enak, tapi harus *halal* dan baik."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Wahai manusia, makanlah dari makanan yang halal dan baik yang terdapat di bumi. Surat Al-Baqarah, ayat seratus enam puluh delapan.", "show": "Wahai manusia, makanlah dari makanan yang halal dan baik yang terdapat di *bumi.* (QS. Al-Baqarah: 168)"}],
+   "props": [{"icon": "ayat", "ref": "2:168", "words": [0, 6], "tr": "Wahai manusia! Makanlah dari (makanan) yang halal dan baik yang terdapat di bumi", "x": 540, "y": 1150, "at": 1}],
+   "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Tulis kuliner favoritmu di *komentar*."], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Hikmah Pagi tiap hari 06.30"}
+ ]
+}

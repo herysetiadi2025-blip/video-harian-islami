@@ -1,0 +1,16 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Charon", "theme": "comic", "style3d": "comic", "character": "hasan",
+ "show_chars": true, "label": "TAHUKAH KAMU?", "music_seed": 9, "pillar": "Tahukah kamu: kopi dan para sufi Yaman",
+ "thumb": {"headline": "Kopi dulu jadi *teman ibadah*?", "sub": "Tahukah Kamu  •  Sejarah Kopi", "icon": "book", "tag": "Tahukah Kamu", "pose": "think"},
+ "scenes": [
+  {"say": ["Tahukah kamu, kopi yang kamu minum tiap pagi dulunya jadi *teman ibadah*?"], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Abad kelima belas, para sufi di Yaman meminum kopi di malam hari.", "show": "Abad ke-15, para *sufi* di Yaman meminum kopi di malam hari."}], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Tujuannya supaya tetap *terjaga* untuk zikir dan salat malam."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Dari Yaman, kopi menyebar ke Makkah, Kairo, lalu ke seluruh *dunia*."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Mereka menjalankan perintah Allah, bangunlah di malam hari, kecuali sebagian kecil. Surat Al-Muzzammil, ayat dua.", "show": "Mereka menjalankan perintah Allah, bangunlah di malam hari, kecuali sebagian *kecil.* (QS. Al-Muzzammil: 2)"}],
+   "props": [{"icon": "ayat", "ref": "73:2", "tr": "bangunlah (untuk salat) pada malam hari, kecuali sebagian kecil", "x": 540, "y": 1150, "at": 1}],
+   "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Malam ini, coba bangun sebentar untuk *tahajud*, yuk."], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Tahukah Kamu tiap Selasa & Jumat"}
+ ]
+}

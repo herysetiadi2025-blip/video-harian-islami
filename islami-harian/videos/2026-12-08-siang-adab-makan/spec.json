@@ -1,0 +1,14 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Bodi", "theme": "comic", "style3d": "comic", "character": "rahman",
+ "show_chars": true, "label": "AMALAN HARIAN", "music_seed": 8, "pillar": "Amalan Harian: tiga adab makan",
+ "thumb": {"headline": "3 hal kecil biar makanmu *berkah*", "sub": "Amalan Harian  •  HR. Bukhari 5376", "icon": "home", "tag": "Amalan Harian", "pose": "think"},
+ "scenes": [
+  {"say": ["Ada tiga hal kecil saat makan yang bikin makananmu *berkah*."], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Dulu, tangan seorang anak kecil ke mana-mana di atas *nampan*."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Nabi menegurnya dengan lembut. Pertama, ucapkan *bismillah*."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Kedua, makan dengan tangan *kanan*."], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Ketiga, ambil yang paling dekat denganmu. Diriwayatkan Bukhari, nomor lima ribu tiga ratus tujuh puluh enam.", "show": "Ketiga, ambil yang paling *dekat* denganmu. (HR. Bukhari 5376)"}], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "happy", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Yuk, mulai dari *makan siang* ini."], "props": [], "chars": [{"id": "a", "pose": "thumbs", "face": "happy", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Amalan Harian tiap 12.00"}
+ ]
+}

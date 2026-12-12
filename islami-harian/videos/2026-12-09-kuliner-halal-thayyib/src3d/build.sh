@@ -1,0 +1,1 @@
+{ sed -n '1,11p' /tmp/hb/info/www/index.html; cat scene.js /mnt/project-files/islami-harian/assets/characters/chars.js; echo "const CHAR_KIND = 'rahman';"; cat /mnt/project-files/islami-harian/assets/characters/charman.js anim.js overlay.js; echo '</script></body></html>'; } > www/index.html

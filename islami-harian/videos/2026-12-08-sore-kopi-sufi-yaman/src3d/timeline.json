@@ -1,0 +1,378 @@
+{
+ "dur": 44,
+ "bounds": [
+  0.6,
+  6.96,
+  12.74,
+  18.795,
+  25.704,
+  35.796,
+  40.842
+ ],
+ "sents": [
+  {
+   "scene": 0,
+   "start": 1.2,
+   "end": 6.16,
+   "words": [
+    {
+     "w": "Tahukah",
+     "key": false,
+     "t": 1.2
+    },
+    {
+     "w": "kamu,",
+     "key": false,
+     "t": 1.656
+    },
+    {
+     "w": "kopi",
+     "key": false,
+     "t": 2.46
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 2.83
+    },
+    {
+     "w": "kamu",
+     "key": false,
+     "t": 3.015
+    },
+    {
+     "w": "minum",
+     "key": false,
+     "t": 3.385
+    },
+    {
+     "w": "tiap",
+     "key": false,
+     "t": 3.755
+    },
+    {
+     "w": "pagi",
+     "key": false,
+     "t": 3.94
+    },
+    {
+     "w": "dulunya",
+     "key": false,
+     "t": 4.31
+    },
+    {
+     "w": "jadi",
+     "key": false,
+     "t": 4.865
+    },
+    {
+     "w": "teman",
+     "key": true,
+     "t": 5.235
+    },
+    {
+     "w": "ibadah?",
+     "key": true,
+     "t": 5.605
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 1,
+   "start": 7.26,
+   "end": 11.94,
+   "words": [
+    {
+     "w": "Abad",
+     "key": false,
+     "t": 7.26
+    },
+    {
+     "w": "ke-15,",
+     "key": false,
+     "t": 7.92
+    },
+    {
+     "w": "para",
+     "key": false,
+     "t": 8.9
+    },
+    {
+     "w": "sufi",
+     "key": true,
+     "t": 9.258
+    },
+    {
+     "w": "di",
+     "key": false,
+     "t": 9.615
+    },
+    {
+     "w": "Yaman",
+     "key": false,
+     "t": 9.794
+    },
+    {
+     "w": "meminum",
+     "key": false,
+     "t": 10.152
+    },
+    {
+     "w": "kopi",
+     "key": false,
+     "t": 10.688
+    },
+    {
+     "w": "di",
+     "key": false,
+     "t": 11.046
+    },
+    {
+     "w": "malam",
+     "key": false,
+     "t": 11.225
+    },
+    {
+     "w": "hari.",
+     "key": false,
+     "t": 11.583
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 2,
+   "start": 13.04,
+   "end": 17.995,
+   "words": [
+    {
+     "w": "Tujuannya",
+     "key": false,
+     "t": 13.04
+    },
+    {
+     "w": "supaya",
+     "key": false,
+     "t": 13.783
+    },
+    {
+     "w": "tetap",
+     "key": false,
+     "t": 14.527
+    },
+    {
+     "w": "terjaga",
+     "key": true,
+     "t": 15.022
+    },
+    {
+     "w": "untuk",
+     "key": false,
+     "t": 15.765
+    },
+    {
+     "w": "zikir",
+     "key": false,
+     "t": 16.261
+    },
+    {
+     "w": "dan",
+     "key": false,
+     "t": 16.756
+    },
+    {
+     "w": "salat",
+     "key": false,
+     "t": 17.004
+    },
+    {
+     "w": "malam.",
+     "key": false,
+     "t": 17.499
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 3,
+   "start": 19.095,
+   "end": 24.904,
+   "words": [
+    {
+     "w": "Dari",
+     "key": false,
+     "t": 19.095
+    },
+    {
+     "w": "Yaman,",
+     "key": false,
+     "t": 19.555
+    },
+    {
+     "w": "kopi",
+     "key": false,
+     "t": 20.315
+    },
+    {
+     "w": "menyebar",
+     "key": false,
+     "t": 20.735
+    },
+    {
+     "w": "ke",
+     "key": false,
+     "t": 21.365
+    },
+    {
+     "w": "Makkah,",
+     "key": false,
+     "t": 21.575
+    },
+    {
+     "w": "Kairo,",
+     "key": false,
+     "t": 22.395
+    },
+    {
+     "w": "lalu",
+     "key": false,
+     "t": 23.355
+    },
+    {
+     "w": "ke",
+     "key": false,
+     "t": 23.742
+    },
+    {
+     "w": "seluruh",
+     "key": false,
+     "t": 23.936
+    },
+    {
+     "w": "dunia.",
+     "key": true,
+     "t": 24.517
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 4,
+   "start": 26.004,
+   "end": 34.996,
+   "words": [
+    {
+     "w": "Mereka",
+     "key": false,
+     "t": 26.004
+    },
+    {
+     "w": "menjalankan",
+     "key": false,
+     "t": 26.557
+    },
+    {
+     "w": "perintah",
+     "key": false,
+     "t": 27.294
+    },
+    {
+     "w": "Allah,",
+     "key": false,
+     "t": 27.847
+    },
+    {
+     "w": "bangunlah",
+     "key": false,
+     "t": 28.776
+    },
+    {
+     "w": "di",
+     "key": false,
+     "t": 29.328
+    },
+    {
+     "w": "malam",
+     "key": false,
+     "t": 29.513
+    },
+    {
+     "w": "hari,",
+     "key": false,
+     "t": 29.881
+    },
+    {
+     "w": "kecuali",
+     "key": false,
+     "t": 30.79
+    },
+    {
+     "w": "sebagian",
+     "key": false,
+     "t": 31.343
+    },
+    {
+     "w": "kecil.",
+     "key": true,
+     "t": 31.896
+    }
+   ],
+   "pill": "QS. Al-Muzzammil: 2",
+   "pill_t": 33.164
+  },
+  {
+   "scene": 5,
+   "start": 36.096,
+   "end": 39.842,
+   "words": [
+    {
+     "w": "Malam",
+     "key": false,
+     "t": 36.1
+    },
+    {
+     "w": "ini,",
+     "key": false,
+     "t": 36.41
+    },
+    {
+     "w": "coba",
+     "key": false,
+     "t": 37.06
+    },
+    {
+     "w": "bangun",
+     "key": false,
+     "t": 37.76
+    },
+    {
+     "w": "sebentar",
+     "key": false,
+     "t": 38.138
+    },
+    {
+     "w": "untuk",
+     "key": false,
+     "t": 38.705
+    },
+    {
+     "w": "tahajud,",
+     "key": true,
+     "t": 39.084
+    },
+    {
+     "w": "yuk.",
+     "key": false,
+     "t": 39.651
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  }
+ ]
+}

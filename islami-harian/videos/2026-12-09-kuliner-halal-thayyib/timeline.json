@@ -1,0 +1,136 @@
+{
+ "engine": "Gemini gemini-3.8-flash-tts / Bodi (per scene)",
+ "duration": 40,
+ "frames": 1200,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "bounds": [
+  0.0,
+  6.469999999999999,
+  13.305708333333332,
+  17.402625,
+  21.528375,
+  32.60000000000001,
+  35.948875
+ ],
+ "timeline": [
+  [
+   {
+    "show": "Enam kota di Indonesia baru saja masuk daftar kuliner *terbaik* dunia.",
+    "start": 0.6,
+    "end": 5.449999999999999,
+    "phr": [
+     [
+      0.6,
+      5.449958333333333
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Rendang, sate, soto, semuanya bikin lidah dunia *jatuh cinta*.",
+    "start": 6.769999999999999,
+    "end": 12.505708333333333,
+    "phr": [
+     [
+      6.769999999999999,
+      7.469999999999999
+     ],
+     [
+      7.629999999999999,
+      8.37
+     ],
+     [
+      8.549999999999999,
+      9.149999999999999
+     ],
+     [
+      9.489999999999998,
+      12.505708333333333
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Tapi ada satu syarat makanan yang Allah *tekankan*.",
+    "start": 13.605708333333332,
+    "end": 16.602625,
+    "phr": [
+     [
+      13.605708333333332,
+      16.602625
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Bukan cuma enak, tapi harus *halal* dan baik.",
+    "start": 17.702625,
+    "end": 20.728375,
+    "phr": [
+     [
+      17.702625,
+      18.522625
+     ],
+     [
+      18.902625,
+      20.728375
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Wahai manusia, makanlah dari makanan yang halal dan baik yang terdapat di *bumi.* (QS. Al-Baqarah: 168)",
+    "start": 21.828375,
+    "end": 31.541583333333335,
+    "phr": [
+     [
+      21.828375,
+      22.968375
+     ],
+     [
+      23.668375,
+      26.948375000000002
+     ],
+     [
+      27.068375000000003,
+      27.488375
+     ],
+     [
+      28.428375000000003,
+      29.368375
+     ],
+     [
+      29.848375,
+      31.541583333333335
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Tulis kuliner favoritmu di *komentar*.",
+    "start": 32.900000000000006,
+    "end": 34.948875,
+    "phr": [
+     [
+      32.900000000000006,
+      34.948875
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 35.948875,
+    "end": 35.948875
+   }
+  ]
+ ]
+}
