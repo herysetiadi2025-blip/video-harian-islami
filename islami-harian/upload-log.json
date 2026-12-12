@@ -1,0 +1,107 @@
+[
+ {
+  "slug": "2026-12-03-hari-bolos",
+  "slot": "test-shareNow",
+  "youtube_post_id": "6b1175730486f6e453f6ff5c",
+  "tiktok_post_id": "6b117577b513ce20872178de",
+  "dueAt": "2026-12-03T20:58:00+07:00"
+ },
+ {
+  "slug": "2026-12-04-rekap-amal",
+  "slot": "06:30",
+  "youtube_post_id": "6b11e3db5deb31a3695cbdb7",
+  "tiktok_post_id": "6b11e3dc830883ba95e1d59e",
+  "dueAt": "2026-12-04T06:30:00+07:00"
+ },
+ {
+  "slug": "2026-12-04-sore-cabai-rezeki",
+  "slot": "18:30",
+  "youtube_post_id": "6b12ac577c1731ef54a15af5",
+  "tiktok_post_id": "6b12ac5be611dfba031d9f35",
+  "dueAt": "2026-12-04T19:04:00+07:00",
+  "note": "revised v2, held then published on user OK"
+ },
+ {
+  "slug": "2026-12-05-hujan-berkah",
+  "slot": "06:30",
+  "youtube_post_id": "6b1352ed791eaf0af2335b06",
+  "tiktok_post_id": "6b1352f0a9e9f3efc0e3c170",
+  "dueAt": "2026-12-05T06:55:00+07:00",
+  "note": "3D version, approved by user"
+ },
+ {
+  "slug": "2026-12-05-sore-cordoba-andalusia-1",
+  "slot": "18:30",
+  "youtube_post_id": "6b13f0a31a3bc28f858d9609",
+  "tiktok_post_id": "6b13f0a4290714f1531a3285",
+  "dueAt": "2026-12-05T18:30:00+07:00"
+ },
+ {
+  "slug": "2026-12-06-sepuluh-detik",
+  "slot": "06:30",
+  "youtube_post_id": "6b14952c8f3fff7d7297a849",
+  "tiktok_post_id": "6b14952d917a597feb66a435",
+  "dueAt": "2026-12-06T06:30:00+07:00",
+  "note": "approved by user"
+ },
+ {
+  "slug": "2026-12-06-sore-andalusia-2-perpecahan",
+  "slot": "18:30",
+  "youtube_post_id": "6b154de9917a597febb9fb29",
+  "tiktok_post_id": "6b154dec1c202fc1dc822fc3",
+  "facebook_post_id": "6b154df76f7991d6c540b23d",
+  "dueAt": "2026-12-06T18:58:00+07:00",
+  "note": "approved late, shareNow"
+ },
+ {
+  "slug": "2026-12-07-candaan-lisan",
+  "slot": "06:30",
+  "youtube_post_id": "6b15e41268318216faafd657",
+  "tiktok_post_id": "6b15e415e64ea5ccb4e9f53a",
+  "facebook_post_id": "6b15e420e73672f5f7c723d6",
+  "dueAt": "2026-12-07T05:39:00+07:00",
+  "note": "posted early at 05:39 WIB on coordinator request (user asked if live)"
+ },
+ {
+  "slug": "2026-12-07-siang-doa-keluar-rumah",
+  "slot": "siang",
+  "youtube_post_id": "6b16382dc706e62d56312d5a",
+  "tiktok_post_id": "6b16382ec706e62d56312da9",
+  "facebook_post_id": "6b16382ec54b0ff2c98551bd",
+  "dueAt": "2026-12-07T12:00:00+07:00"
+ },
+ {
+  "slug": "2026-12-07-sore-al-jazari",
+  "slot": "sore",
+  "youtube_post_id": "6b1693ca7fdb9995a0835661",
+  "tiktok_post_id": "6b1693cb7fdb9995a0835725",
+  "facebook_post_id": "6b1693cd7efd394917f5ab48",
+  "dueAt": "2026-12-07T18:30:00+07:00"
+ },
+ {
+  "slug": "2026-12-08-bahasa-tanda-kebesaran",
+  "slot": "pagi",
+  "youtube_post_id": "6b176c52fefd84487b33cdaf",
+  "tiktok_post_id": "6b176c55fefd84487b33d12e",
+  "facebook_post_id": "6b176c60ca111b1e87208825",
+  "dueAt": "2026-12-08T09:32:00+07:00",
+  "note": "late morning video, shareNow on user OK"
+ },
+ {
+  "slug": "2026-12-08-sore-kopi-sufi-yaman",
+  "slot": "sore",
+  "youtube_post_id": "6b17e52f1c781cfeae718791",
+  "tiktok_post_id": "6b17e5302ad9763be7370063",
+  "facebook_post_id": "6b17e5318962363c2503a4e2",
+  "dueAt": "2026-12-08T18:30:00+07:00"
+ },
+ {
+  "slug": "2026-12-09-kuliner-halal-thayyib",
+  "slot": "pagi",
+  "youtube_post_id": "6b18c21be1411cd0876baae4",
+  "tiktok_post_id": "6b18c21d6c8b830c75ef5f3c",
+  "facebook_post_id": "6b18c22894ff62185632acb5",
+  "dueAt": "2026-12-09T09:51:00+07:00",
+  "note": "late morning video, shareNow (user OK)"
+ }
+]

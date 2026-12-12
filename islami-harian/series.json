@@ -1,0 +1,27 @@
+{
+ "current": {
+  "title": "Runtuhnya Andalusia",
+  "parts": 5,
+  "next_part": 3,
+  "outline": [
+   "Kejayaan Cordoba: kota paling terang di Eropa",
+   "Perpecahan: muluk ath-thawaif, saudara saling serang",
+   "Minta tolong ke musuh: harga sebuah perpecahan",
+   "Granada, benteng terakhir (1492)",
+   "Pelajaran: QS. Ali Imran 103, jangan bercerai-berai"
+  ],
+  "note": "verify every historical claim before writing; cite source on screen/caption"
+ },
+ "done": [
+  {
+   "part": 1,
+   "folder": "videos/2026-12-05-sore-cordoba-andalusia-1",
+   "title": "Kejayaan Cordoba"
+  },
+  {
+   "part": 2,
+   "folder": "videos/2026-12-06-sore-andalusia-2-perpecahan",
+   "title": "Perpecahan: Muluk ath-Thawaif"
+  }
+ ]
+}
