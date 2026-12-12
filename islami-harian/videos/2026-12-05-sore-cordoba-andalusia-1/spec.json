@@ -1,0 +1,19 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Orus", "theme": "parallax", "show_chars": true,
+ "label": "SERI ANDALUSIA", "music_seed": 2, "pillar": "Seri bersambung: Runtuhnya Andalusia, bagian 1",
+ "thumb": {"headline": "Kota paling *terang* di Eropa itu kota *Muslim*", "sub": "Runtuhnya Andalusia  •  Bagian 1", "icon": "bulb", "tag": "Seri Andalusia"},
+ "scenes": [
+  {"say": ["Seribu tahun lalu, kota paling *terang* di Eropa adalah kota *Muslim.*", "Namanya *Cordoba.*"],
+   "props": [{"icon": "bulb", "x": 750, "y": 1150, "size": 340, "at": 0}],
+   "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Saat banyak kota Eropa masih gelap, jalan Cordoba disebut sudah diterangi *lampu.*",
+           {"say": "Perpustakaan Khalifah Al-Hakam kedua, konon menyimpan sekitar empat ratus ribu buku.", "show": "Perpustakaan Khalifah Al-Hakam II, konon menyimpan sekitar *400 ribu* buku."}],
+   "props": [{"icon": "book", "x": 750, "y": 1150, "size": 340, "at": 0}],
+   "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Rahasianya? Mereka memegang perintah pertama dalam Al-Qur'an.", "Bacalah dengan menyebut nama Tuhanmu yang menciptakan."],
+   "props": [{"icon": "ayat", "ref": "96:1", "tr": "Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan", "x": 540, "y": 1150, "at": 1}]},
+  {"say": ["Tapi kota secemerlang ini, akhirnya *runtuh.*", "Apa yang menghancurkannya? Simak bagian dua, besok sore."],
+   "chars": [{"id": "a", "pose": "shock", "face": "shock", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Bagian 2 besok 18.30"}
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Bodi", "theme": "papercut", "style3d": "papercut", "character": "rahman",
+ "show_chars": true, "label": "AMALAN HARIAN", "music_seed": 9, "pillar": "Amalan Harian (contoh 25 detik, 3 transisi)",
+ "thumb": {"headline": "Sedekah *tanpa uang?*", "sub": "Amalan Harian  •  HR. Tirmidzi 1956", "icon": "smile", "tag": "Amalan Harian", "pose": "think"},
+ "scenes": [
+  {"say": ["Mau *sedekah*, tapi dompet lagi tipis?"], "props": [], "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Tenang, ada sedekah yang *gratis.*"], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [{"say": "Nabi bilang, *senyummu* di depan saudaramu adalah sedekah. Diriwayatkan Tirmidzi, nomor seribu sembilan ratus lima puluh enam.", "show": "Nabi bilang, *senyummu* di depan saudaramu adalah sedekah. (HR. Tirmidzi 1956)"}], "props": [], "chars": [{"id": "a", "pose": "explain", "face": "happy", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Hari ini, kasih senyum ke *tiga* orang. Siapa yang pertama?"], "props": [], "chars": [{"id": "a", "pose": "thumbs", "face": "happy", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Tulis di komentar"}
+ ]
+}

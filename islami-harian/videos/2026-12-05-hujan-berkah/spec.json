@@ -1,0 +1,140 @@
+{
+ "brand": "Belajar Sejarah Islam",
+ "voice": "Bodi",
+ "theme": "flat",
+ "show_chars": true,
+ "label": "HIKMAH PAGI",
+ "music_seed": 1,
+ "pillar": "Hikmah Pagi (musim hujan)",
+ "thumb": {
+  "headline": "Hujan turun, kamu *ngeluh* atau *berdoa?*",
+  "sub": "Hikmah Pagi  •  HR. Bukhari 1032",
+  "icon": "cloud_rain",
+  "tag": "Hikmah Pagi",
+  "pose": "think"
+ },
+ "scenes": [
+  {
+   "say": [
+    "Hujan seharian, kamu lebih sering *ngeluh*, atau *berdoa?*",
+    "Banyak yang lupa, hujan itu bukan sekadar cuaca."
+   ],
+   "props": [
+    {
+     "icon": "cloud_rain",
+     "x": 750,
+     "y": 1150,
+     "size": 340,
+     "at": 0
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "pose": "shrug",
+     "face": "sad",
+     "x": 290,
+     "y": 1640,
+     "at": 0,
+     "poses": [
+      {
+       "at": 1,
+       "pose": "think",
+       "face": "smile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    "Al-Qur'an menyebutnya air yang penuh *berkah.*",
+    "Dan dari langit Kami turunkan air yang memberi berkah, lalu Kami tumbuhkan dengan air itu pepohonan yang rindang."
+   ],
+   "props": [
+    {
+     "icon": "sprout",
+     "x": 540,
+     "y": 1150,
+     "size": 340,
+     "at": 0,
+     "until": 1
+    },
+    {
+     "icon": "ayat",
+     "ref": "50:9",
+     "words": [
+      0,
+      8
+     ],
+     "tr": "Dan dari langit Kami turunkan air yang memberi berkah, lalu Kami tumbuhkan dengan (air) itu pepohonan yang rindang",
+     "x": 540,
+     "y": 1150,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": [
+    "Nabi pun berdoa saat hujan turun.",
+    {
+     "say": "Allahumma shayyiban nafi'an.",
+     "show": "*Allahumma shayyiban nafi'an.*"
+    },
+    {
+     "say": "Ya Allah, jadikan hujan ini bermanfaat. Diriwayatkan Bukhari, nomor seribu tiga puluh dua.",
+     "show": "\"Ya Allah, jadikan hujan ini bermanfaat.\" (HR. Bukhari 1032)"
+    }
+   ],
+   "props": [
+    {
+     "icon": "hand_heart",
+     "x": 750,
+     "y": 1150,
+     "size": 330,
+     "at": 0
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "pose": "explain",
+     "face": "smile",
+     "x": 290,
+     "y": 1640,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "Jadi, kalau hujan turun lagi, ganti keluhan dengan *doa.*",
+    "Kamu biasanya ngapain pas hujan? Tulis di komentar."
+   ],
+   "props": [
+    {
+     "icon": "chat",
+     "x": 750,
+     "y": 1150,
+     "size": 320,
+     "at": 1
+    }
+   ],
+   "chars": [
+    {
+     "id": "a",
+     "pose": "thumbs",
+     "face": "happy",
+     "x": 290,
+     "y": 1640,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "thanks": "Terima kasih telah menyimak",
+   "cta": "Tulis jawabanmu di komentar"
+  }
+ ]
+}

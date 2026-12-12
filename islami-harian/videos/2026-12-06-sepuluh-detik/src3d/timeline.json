@@ -1,0 +1,389 @@
+{
+ "dur": 41,
+ "bounds": [
+  0.6,
+  7.87,
+  16.425,
+  28.618,
+  37.462
+ ],
+ "sents": [
+  {
+   "scene": 0,
+   "start": 1.2,
+   "end": 4.26,
+   "words": [
+    {
+     "w": "Baru",
+     "key": false,
+     "t": 1.2
+    },
+    {
+     "w": "10",
+     "key": false,
+     "t": 1.55
+    },
+    {
+     "w": "detik",
+     "key": false,
+     "t": 1.725
+    },
+    {
+     "w": "masuk",
+     "key": false,
+     "t": 2.075
+    },
+    {
+     "w": "lapangan,",
+     "key": false,
+     "t": 2.425
+    },
+    {
+     "w": "langsung",
+     "key": false,
+     "t": 3.21
+    },
+    {
+     "w": "kartu",
+     "key": true,
+     "t": 3.56
+    },
+    {
+     "w": "merah.",
+     "key": true,
+     "t": 3.91
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 0,
+   "start": 4.78,
+   "end": 7.07,
+   "words": [
+    {
+     "w": "Videonya",
+     "key": false,
+     "t": 4.78
+    },
+    {
+     "w": "viral,",
+     "key": false,
+     "t": 5.317
+    },
+    {
+     "w": "banyak",
+     "key": false,
+     "t": 5.675
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 6.354
+    },
+    {
+     "w": "ketawa.",
+     "key": false,
+     "t": 6.533
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 1,
+   "start": 8.17,
+   "end": 10.67,
+   "words": [
+    {
+     "w": "Tapi",
+     "key": false,
+     "t": 8.17
+    },
+    {
+     "w": "jujur,",
+     "key": false,
+     "t": 8.465
+    },
+    {
+     "w": "kita",
+     "key": false,
+     "t": 8.761
+    },
+    {
+     "w": "juga",
+     "key": false,
+     "t": 9.636
+    },
+    {
+     "w": "sering",
+     "key": false,
+     "t": 9.932
+    },
+    {
+     "w": "begitu.",
+     "key": false,
+     "t": 10.227
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 1,
+   "start": 11.33,
+   "end": 15.625,
+   "words": [
+    {
+     "w": "1",
+     "key": false,
+     "t": 11.33
+    },
+    {
+     "w": "detik",
+     "key": false,
+     "t": 11.508
+    },
+    {
+     "w": "emosi,",
+     "key": true,
+     "t": 11.864
+    },
+    {
+     "w": "hilang",
+     "key": false,
+     "t": 12.397
+    },
+    {
+     "w": "semua",
+     "key": false,
+     "t": 13.313
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 13.669
+    },
+    {
+     "w": "sudah",
+     "key": false,
+     "t": 13.847
+    },
+    {
+     "w": "dibangun",
+     "key": false,
+     "t": 14.202
+    },
+    {
+     "w": "berbulan-bulan.",
+     "key": false,
+     "t": 14.736
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 2,
+   "start": 16.725,
+   "end": 20.305,
+   "words": [
+    {
+     "w": "Nabi",
+     "key": false,
+     "t": 16.725
+    },
+    {
+     "w": "bilang,",
+     "key": false,
+     "t": 17.097
+    },
+    {
+     "w": "orang",
+     "key": false,
+     "t": 17.469
+    },
+    {
+     "w": "kuat",
+     "key": true,
+     "t": 18.261
+    },
+    {
+     "w": "itu",
+     "key": false,
+     "t": 18.447
+    },
+    {
+     "w": "bukan",
+     "key": false,
+     "t": 18.818
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 19.19
+    },
+    {
+     "w": "jago",
+     "key": false,
+     "t": 19.376
+    },
+    {
+     "w": "bergulat.",
+     "key": false,
+     "t": 19.748
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 2,
+   "start": 20.965,
+   "end": 27.818,
+   "words": [
+    {
+     "w": "Tapi",
+     "key": false,
+     "t": 20.965
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 21.391
+    },
+    {
+     "w": "bisa",
+     "key": false,
+     "t": 21.604
+    },
+    {
+     "w": "menguasai",
+     "key": true,
+     "t": 22.03
+    },
+    {
+     "w": "dirinya",
+     "key": true,
+     "t": 22.668
+    },
+    {
+     "w": "saat",
+     "key": false,
+     "t": 23.307
+    },
+    {
+     "w": "marah.",
+     "key": false,
+     "t": 23.52
+    }
+   ],
+   "pill": "HR. Bukhari 6114",
+   "pill_t": 24.625
+  },
+  {
+   "scene": 3,
+   "start": 28.918,
+   "end": 32.538,
+   "words": [
+    {
+     "w": "Jadi",
+     "key": false,
+     "t": 28.918
+    },
+    {
+     "w": "sebelum",
+     "key": false,
+     "t": 29.331
+    },
+    {
+     "w": "meledak,",
+     "key": false,
+     "t": 29.951
+    },
+    {
+     "w": "tarik",
+     "key": false,
+     "t": 31.091
+    },
+    {
+     "w": "napas",
+     "key": false,
+     "t": 31.504
+    },
+    {
+     "w": "10",
+     "key": true,
+     "t": 31.918
+    },
+    {
+     "w": "detik.",
+     "key": true,
+     "t": 32.124
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 3,
+   "start": 33.338,
+   "end": 36.462,
+   "words": [
+    {
+     "w": "Kamu",
+     "key": false,
+     "t": 33.338
+    },
+    {
+     "w": "paling",
+     "key": false,
+     "t": 33.598
+    },
+    {
+     "w": "susah",
+     "key": false,
+     "t": 33.858
+    },
+    {
+     "w": "nahan",
+     "key": false,
+     "t": 34.119
+    },
+    {
+     "w": "emosi",
+     "key": false,
+     "t": 34.379
+    },
+    {
+     "w": "pas",
+     "key": false,
+     "t": 34.77
+    },
+    {
+     "w": "apa?",
+     "key": false,
+     "t": 34.9
+    },
+    {
+     "w": "Tulis",
+     "key": false,
+     "t": 35.161
+    },
+    {
+     "w": "di",
+     "key": false,
+     "t": 35.941
+    },
+    {
+     "w": "komentar.",
+     "key": false,
+     "t": 36.071
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  }
+ ]
+}

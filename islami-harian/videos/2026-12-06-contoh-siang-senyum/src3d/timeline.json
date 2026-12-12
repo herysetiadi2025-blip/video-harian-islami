@@ -1,0 +1,193 @@
+{
+ "dur": 28,
+ "bounds": [
+  0.6,
+  4.494,
+  8.629,
+  19.837,
+  24.586
+ ],
+ "sents": [
+  {
+   "scene": 0,
+   "start": 1.28,
+   "end": 3.694,
+   "words": [
+    {
+     "w": "Mau",
+     "key": false,
+     "t": 1.28
+    },
+    {
+     "w": "sedekah,",
+     "key": true,
+     "t": 1.4
+    },
+    {
+     "w": "tapi",
+     "key": false,
+     "t": 1.9
+    },
+    {
+     "w": "dompet",
+     "key": false,
+     "t": 2.349
+    },
+    {
+     "w": "lagi",
+     "key": false,
+     "t": 2.797
+    },
+    {
+     "w": "tipis?",
+     "key": false,
+     "t": 3.246
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 1,
+   "start": 4.794,
+   "end": 7.829,
+   "words": [
+    {
+     "w": "Tenang,",
+     "key": false,
+     "t": 4.794
+    },
+    {
+     "w": "ada",
+     "key": false,
+     "t": 5.934
+    },
+    {
+     "w": "sedekah",
+     "key": false,
+     "t": 6.408
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 7.118
+    },
+    {
+     "w": "gratis.",
+     "key": true,
+     "t": 7.355
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  },
+  {
+   "scene": 2,
+   "start": 8.929,
+   "end": 19.037,
+   "words": [
+    {
+     "w": "Nabi",
+     "key": false,
+     "t": 8.929
+    },
+    {
+     "w": "bilang,",
+     "key": false,
+     "t": 9.449
+    },
+    {
+     "w": "senyummu",
+     "key": true,
+     "t": 10.329
+    },
+    {
+     "w": "di",
+     "key": false,
+     "t": 10.907
+    },
+    {
+     "w": "depan",
+     "key": false,
+     "t": 11.099
+    },
+    {
+     "w": "saudaramu",
+     "key": false,
+     "t": 11.484
+    },
+    {
+     "w": "adalah",
+     "key": false,
+     "t": 12.254
+    },
+    {
+     "w": "sedekah.",
+     "key": false,
+     "t": 12.832
+    }
+   ],
+   "pill": "HR. Tirmidzi 1956",
+   "pill_t": 14.389
+  },
+  {
+   "scene": 3,
+   "start": 20.137,
+   "end": 23.586,
+   "words": [
+    {
+     "w": "Hari",
+     "key": false,
+     "t": 20.137
+    },
+    {
+     "w": "ini,",
+     "key": false,
+     "t": 20.417
+    },
+    {
+     "w": "kasih",
+     "key": false,
+     "t": 21.177
+    },
+    {
+     "w": "senyum",
+     "key": false,
+     "t": 21.462
+    },
+    {
+     "w": "ke",
+     "key": false,
+     "t": 21.746
+    },
+    {
+     "w": "tiga",
+     "key": true,
+     "t": 21.889
+    },
+    {
+     "w": "orang.",
+     "key": false,
+     "t": 22.173
+    },
+    {
+     "w": "Siapa",
+     "key": false,
+     "t": 22.817
+    },
+    {
+     "w": "yang",
+     "key": false,
+     "t": 23.074
+    },
+    {
+     "w": "pertama?",
+     "key": false,
+     "t": 23.202
+    }
+   ],
+   "pill": null,
+   "pill_t": null
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "engine": "Gemini gemini (cached) / Bodi (per scene)",
+ "duration": 45,
+ "frames": 1350,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "bounds": [
+  0.0,
+  9.060666666666666,
+  20.82345833333334,
+  32.946250000000006,
+  41.49870833333333
+ ],
+ "timeline": [
+  [
+   {
+    "show": "Hujan seharian, kamu lebih sering *ngeluh*, atau *berdoa?*",
+    "start": 0.88,
+    "end": 4.22,
+    "phr": [
+     [
+      0.88,
+      1.92
+     ],
+     [
+      2.36,
+      3.3400000000000003
+     ],
+     [
+      3.68,
+      4.22
+     ]
+    ]
+   },
+   {
+    "show": "Banyak yang lupa, hujan itu bukan sekadar cuaca.",
+    "start": 5.239999999999999,
+    "end": 8.260666666666667,
+    "phr": [
+     [
+      5.239999999999999,
+      6.18
+     ],
+     [
+      6.499999999999999,
+      8.260708333333334
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Al-Qur'an menyebutnya air yang penuh *berkah.*",
+    "start": 9.360666666666667,
+    "end": 12.240666666666668,
+    "phr": [
+     [
+      9.360666666666667,
+      12.240666666666668
+     ]
+    ]
+   },
+   {
+    "show": "Dan dari langit Kami turunkan air yang memberi berkah, lalu Kami tumbuhkan dengan air itu pepohonan yang rindang.",
+    "start": 13.120666666666667,
+    "end": 20.023458333333338,
+    "phr": [
+     [
+      13.120666666666667,
+      16.000666666666667
+     ],
+     [
+      16.58066666666667,
+      20.023458333333334
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Nabi pun berdoa saat hujan turun.",
+    "start": 21.12345833333334,
+    "end": 22.82345833333334,
+    "phr": [
+     [
+      21.12345833333334,
+      22.82345833333334
+     ]
+    ]
+   },
+   {
+    "show": "*Allahumma shayyiban nafi'an.*",
+    "start": 23.46345833333334,
+    "end": 25.523458333333338,
+    "phr": [
+     [
+      23.46345833333334,
+      25.523458333333338
+     ]
+    ]
+   },
+   {
+    "show": "\"Ya Allah, jadikan hujan ini bermanfaat.\" (HR. Bukhari 1032)",
+    "start": 26.36345833333334,
+    "end": 32.14625,
+    "phr": [
+     [
+      26.36345833333334,
+      26.88345833333334
+     ],
+     [
+      27.22345833333334,
+      28.84345833333334
+     ],
+     [
+      29.72345833333334,
+      32.14625000000001
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Jadi, kalau hujan turun lagi, ganti keluhan dengan *doa.*",
+    "start": 33.24625,
+    "end": 37.08625,
+    "phr": [
+     [
+      33.24625,
+      33.76625000000001
+     ],
+     [
+      33.90625,
+      35.126250000000006
+     ],
+     [
+      35.54625,
+      37.08625
+     ]
+    ]
+   },
+   {
+    "show": "Kamu biasanya ngapain pas hujan? Tulis di komentar.",
+    "start": 37.706250000000004,
+    "end": 40.49870833333333,
+    "phr": [
+     [
+      37.706250000000004,
+      39.22625000000001
+     ],
+     [
+      39.74625,
+      40.49870833333334
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 41.49870833333333,
+    "end": 41.49870833333333
+   }
+  ]
+ ]
+}

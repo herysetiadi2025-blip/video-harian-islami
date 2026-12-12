@@ -1,0 +1,52 @@
+{
+ "engine": "Gemini gemini (cached) / Orus (per scene)",
+ "duration": 12,
+ "frames": 360,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "bounds": [
+  0.0,
+  4.822
+ ],
+ "timeline": [
+  [
+   {
+    "show": "Kenapa kota paling *terang* di Eropa, bisa *runtuh?*",
+    "start": 0.6,
+    "end": 4.022,
+    "phr": [
+     [
+      0.6,
+      2.98
+     ],
+     [
+      3.2,
+      4.022
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Bukan karena musuh, tapi karena *perpecahan.* Simak kisahnya.",
+    "start": 5.122,
+    "end": 9.687166666666666,
+    "phr": [
+     [
+      5.122,
+      6.342
+     ],
+     [
+      6.802,
+      8.102
+     ],
+     [
+      8.842,
+      9.687166666666666
+     ]
+    ]
+   }
+  ]
+ ]
+}

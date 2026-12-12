@@ -1,0 +1,90 @@
+{
+ "brand": "Belajar Sejarah Islam",
+ "voice": "Orus",
+ "theme": "parallax",
+ "label": "SERI ANDALUSIA  •  BAGIAN 1",
+ "music_seed": 2,
+ "thumb": {
+  "headline": "Kota paling *terang* di Eropa, kenapa *runtuh?*",
+  "sub": "Runtuhnya Andalusia  •  Bagian 1",
+  "icon": "bulb",
+  "tag": "Seri Andalusia"
+ },
+ "scenes": [
+  {
+   "say": [
+    "Kenapa kota paling *terang* di Eropa, bisa *runtuh?*",
+    "Abad kesepuluh, jalanan Cordoba sudah *berlampu.*"
+   ],
+   "props": [
+    {
+     "icon": "question",
+     "x": 540,
+     "y": 1130,
+     "size": 360,
+     "at": 0,
+     "until": "berlampu"
+    },
+    {
+     "icon": "bulb",
+     "x": 540,
+     "y": 1130,
+     "size": 380,
+     "at": "berlampu"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Musuh terbesarnya bukan dari luar.",
+    {
+     "say": "Tahun seribu tiga puluh satu, kekhalifahannya pecah jadi puluhan kerajaan kecil.",
+     "show": "Tahun *1031*, kekhalifahannya pecah jadi puluhan kerajaan *kecil.*"
+    }
+   ],
+   "props": [
+    {
+     "icon": "shield",
+     "x": 540,
+     "y": 1130,
+     "size": 360,
+     "at": 0,
+     "until": 1
+    },
+    {
+     "icon": "people",
+     "x": 540,
+     "y": 1130,
+     "size": 420,
+     "at": 1,
+     "shake": true
+    }
+   ]
+  },
+  {
+   "say": [
+    "Persis peringatan Al-Qur'an: janganlah kamu berselisih, yang menyebabkan kamu menjadi gentar dan kekuatanmu hilang.",
+    "Siapa yang menyulut perpecahan itu? Simak bagian dua."
+   ],
+   "props": [
+    {
+     "icon": "ayat",
+     "ref": "8:46",
+     "words": [
+      3,
+      8
+     ],
+     "tr": "janganlah kamu berselisih, yang menyebabkan kamu menjadi gentar dan kekuatanmu hilang",
+     "x": 540,
+     "y": 1110,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "thanks": "Terima kasih telah menyimak",
+   "cta": "Follow, jangan lewatkan bagian 2"
+  }
+ ]
+}

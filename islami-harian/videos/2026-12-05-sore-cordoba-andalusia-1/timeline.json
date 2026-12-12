@@ -1,0 +1,148 @@
+{
+ "engine": "Gemini gemini-3.8-flash-lite-tts / Orus (per scene)",
+ "duration": 42,
+ "frames": 1260,
+ "vo_start": 0.6,
+ "thumb_lead": 0.6,
+ "note": "timeline times are before the thumbnail lead; in video.mp4 add thumb_lead",
+ "bounds": [
+  0.0,
+  7.546666666666666,
+  19.702083333333334,
+  28.773875000000004,
+  37.736625000000004
+ ],
+ "timeline": [
+  [
+   {
+    "show": "Seribu tahun lalu, kota paling *terang* di Eropa adalah kota *Muslim.*",
+    "start": 0.6,
+    "end": 4.739999999999999,
+    "phr": [
+     [
+      0.6,
+      1.7599999999999998
+     ],
+     [
+      2.18,
+      4.739958333333333
+     ]
+    ]
+   },
+   {
+    "show": "Namanya *Cordoba.*",
+    "start": 5.56,
+    "end": 6.746666666666666,
+    "phr": [
+     [
+      5.56,
+      6.746666666666666
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Saat banyak kota Eropa masih gelap, jalan Cordoba disebut sudah diterangi *lampu.*",
+    "start": 7.846666666666666,
+    "end": 12.866666666666665,
+    "phr": [
+     [
+      7.846666666666666,
+      9.866666666666665
+     ],
+     [
+      10.366666666666665,
+      12.866666666666665
+     ]
+    ]
+   },
+   {
+    "show": "Perpustakaan Khalifah Al-Hakam II, konon menyimpan sekitar *400 ribu* buku.",
+    "start": 13.466666666666667,
+    "end": 18.902083333333334,
+    "phr": [
+     [
+      13.466666666666667,
+      15.726666666666667
+     ],
+     [
+      16.10666666666667,
+      18.902083333333337
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Rahasianya? Mereka memegang perintah pertama dalam Al-Qur'an.",
+    "start": 20.002083333333335,
+    "end": 23.882083333333334,
+    "phr": [
+     [
+      20.002083333333335,
+      20.862083333333334
+     ],
+     [
+      21.442083333333336,
+      23.882083333333334
+     ]
+    ]
+   },
+   {
+    "show": "Bacalah dengan menyebut nama Tuhanmu yang menciptakan.",
+    "start": 24.582083333333337,
+    "end": 27.873875,
+    "phr": [
+     [
+      24.582083333333337,
+      27.873875000000005
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "Tapi kota secemerlang ini, akhirnya *runtuh.*",
+    "start": 29.073875000000005,
+    "end": 32.113875,
+    "phr": [
+     [
+      29.073875000000005,
+      31.093875000000004
+     ],
+     [
+      31.453875000000004,
+      32.113875
+     ]
+    ]
+   },
+   {
+    "show": "Apa yang menghancurkannya? Simak bagian dua, besok sore.",
+    "start": 33.073875,
+    "end": 36.736625000000004,
+    "phr": [
+     [
+      33.073875,
+      33.973875
+     ],
+     [
+      34.933875,
+      35.873875
+     ],
+     [
+      36.093875000000004,
+      36.736666666666665
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "show": "",
+    "start": 37.736625000000004,
+    "end": 37.736625000000004
+   }
+  ]
+ ]
+}

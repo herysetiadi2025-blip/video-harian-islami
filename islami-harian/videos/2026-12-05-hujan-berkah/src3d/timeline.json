@@ -1,0 +1,444 @@
+{
+"dur": 45.66,
+"bounds": [
+0.6,
+9.660666666666666,
+21.42345833333334,
+33.54625000000001,
+42.098708333333335
+],
+"sents": [
+{
+"scene": 0,
+"start": 1.48,
+"end": 4.82,
+"words": [
+{
+"w": "Hujan",
+"key": false,
+"t": 1.48
+},
+{
+"w": "seharian,",
+"key": false,
+"t": 1.896
+},
+{
+"w": "kamu",
+"key": false,
+"t": 2.96
+},
+{
+"w": "lebih",
+"key": false,
+"t": 3.205
+},
+{
+"w": "sering",
+"key": false,
+"t": 3.45
+},
+{
+"w": "ngeluh,",
+"key": true,
+"t": 3.695
+},
+{
+"w": "atau",
+"key": false,
+"t": 4.28
+},
+{
+"w": "berdoa?",
+"key": true,
+"t": 4.55
+}
+],
+"pill": null
+},
+{
+"scene": 0,
+"start": 5.84,
+"end": 8.861,
+"words": [
+{
+"w": "Banyak",
+"key": false,
+"t": 5.84
+},
+{
+"w": "yang",
+"key": false,
+"t": 6.216
+},
+{
+"w": "lupa,",
+"key": false,
+"t": 6.404
+},
+{
+"w": "hujan",
+"key": false,
+"t": 7.1
+},
+{
+"w": "itu",
+"key": false,
+"t": 7.42
+},
+{
+"w": "bukan",
+"key": false,
+"t": 7.74
+},
+{
+"w": "sekadar",
+"key": false,
+"t": 8.06
+},
+{
+"w": "cuaca.",
+"key": false,
+"t": 8.541
+}
+],
+"pill": null
+},
+{
+"scene": 1,
+"start": 9.961,
+"end": 12.841,
+"words": [
+{
+"w": "Al-Qur'an",
+"key": false,
+"t": 9.961
+},
+{
+"w": "menyebutnya",
+"key": false,
+"t": 10.625
+},
+{
+"w": "air",
+"key": false,
+"t": 11.511
+},
+{
+"w": "yang",
+"key": false,
+"t": 11.733
+},
+{
+"w": "penuh",
+"key": false,
+"t": 11.955
+},
+{
+"w": "berkah.",
+"key": true,
+"t": 12.398
+}
+],
+"pill": null
+},
+{
+"scene": 1,
+"start": 13.721,
+"end": 20.623,
+"words": [
+{
+"w": "Dan",
+"key": false,
+"t": 13.721
+},
+{
+"w": "dari",
+"key": false,
+"t": 13.89
+},
+{
+"w": "langit",
+"key": false,
+"t": 14.229
+},
+{
+"w": "Kami",
+"key": false,
+"t": 14.568
+},
+{
+"w": "turunkan",
+"key": false,
+"t": 14.907
+},
+{
+"w": "air",
+"key": false,
+"t": 15.415
+},
+{
+"w": "yang",
+"key": false,
+"t": 15.584
+},
+{
+"w": "memberi",
+"key": false,
+"t": 15.754
+},
+{
+"w": "berkah,",
+"key": false,
+"t": 16.262
+},
+{
+"w": "lalu",
+"key": false,
+"t": 17.181
+},
+{
+"w": "Kami",
+"key": false,
+"t": 17.543
+},
+{
+"w": "tumbuhkan",
+"key": false,
+"t": 17.905
+},
+{
+"w": "dengan",
+"key": false,
+"t": 18.449
+},
+{
+"w": "air",
+"key": false,
+"t": 18.811
+},
+{
+"w": "itu",
+"key": false,
+"t": 18.993
+},
+{
+"w": "pepohonan",
+"key": false,
+"t": 19.355
+},
+{
+"w": "yang",
+"key": false,
+"t": 20.08
+},
+{
+"w": "rindang.",
+"key": false,
+"t": 20.261
+}
+],
+"pill": null
+},
+{
+"scene": 2,
+"start": 21.723,
+"end": 23.423,
+"words": [
+{
+"w": "Nabi",
+"key": false,
+"t": 21.723
+},
+{
+"w": "pun",
+"key": false,
+"t": 22.063
+},
+{
+"w": "berdoa",
+"key": false,
+"t": 22.233
+},
+{
+"w": "saat",
+"key": false,
+"t": 22.573
+},
+{
+"w": "hujan",
+"key": false,
+"t": 22.743
+},
+{
+"w": "turun.",
+"key": false,
+"t": 23.083
+}
+],
+"pill": null
+},
+{
+"scene": 2,
+"start": 24.063,
+"end": 26.123,
+"words": [
+{
+"w": "Allahumma",
+"key": true,
+"t": 24.063
+},
+{
+"w": "shayyiban",
+"key": true,
+"t": 24.979
+},
+{
+"w": "nafi'an.",
+"key": true,
+"t": 25.666
+}
+],
+"pill": null
+},
+{
+"scene": 2,
+"start": 26.963,
+"end": 32.746,
+"words": [
+{
+"w": "\"Ya",
+"key": false,
+"t": 26.963
+},
+{
+"w": "Allah,",
+"key": false,
+"t": 27.137
+},
+{
+"w": "jadikan",
+"key": false,
+"t": 27.823
+},
+{
+"w": "hujan",
+"key": false,
+"t": 28.309
+},
+{
+"w": "ini",
+"key": false,
+"t": 28.633
+},
+{
+"w": "bermanfaat.\"",
+"key": false,
+"t": 28.957
+}
+],
+"pill": "HR. Bukhari 1032"
+},
+{
+"scene": 3,
+"start": 33.846,
+"end": 37.686,
+"words": [
+{
+"w": "Jadi,",
+"key": false,
+"t": 33.846
+},
+{
+"w": "kalau",
+"key": false,
+"t": 34.506
+},
+{
+"w": "hujan",
+"key": false,
+"t": 34.811
+},
+{
+"w": "turun",
+"key": false,
+"t": 35.116
+},
+{
+"w": "lagi,",
+"key": false,
+"t": 35.421
+},
+{
+"w": "ganti",
+"key": false,
+"t": 36.146
+},
+{
+"w": "keluhan",
+"key": false,
+"t": 36.531
+},
+{
+"w": "dengan",
+"key": false,
+"t": 37.109
+},
+{
+"w": "doa.",
+"key": true,
+"t": 37.494
+}
+],
+"pill": null
+},
+{
+"scene": 3,
+"start": 38.306,
+"end": 41.099,
+"words": [
+{
+"w": "Kamu",
+"key": false,
+"t": 38.306
+},
+{
+"w": "biasanya",
+"key": false,
+"t": 38.61
+},
+{
+"w": "ngapain",
+"key": false,
+"t": 39.066
+},
+{
+"w": "pas",
+"key": false,
+"t": 39.37
+},
+{
+"w": "hujan?",
+"key": false,
+"t": 39.522
+},
+{
+"w": "Tulis",
+"key": false,
+"t": 40.346
+},
+{
+"w": "di",
+"key": false,
+"t": 40.597
+},
+{
+"w": "komentar.",
+"key": false,
+"t": 40.722
+}
+],
+"pill": null
+}
+]
+}

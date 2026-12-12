@@ -1,0 +1,497 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Kalam;src:url(Kalam-Bold.ttf)}
+@font-face{font-family:PopSB;src:url(Poppins-SemiBold.ttf)}
+@font-face{font-family:PopXB;src:url(Poppins-ExtraBold.ttf)}
+@font-face{font-family:AmiriQ;src:url(AmiriQuran-Regular.ttf)}
+html,body{margin:0;background:#000;overflow:hidden}
+canvas{position:absolute;left:0;top:0}
+</style></head><body>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const W = 1080, H = 1920;
+const TL = await (await fetch('timeline.json')).json();
+await Promise.all(['40px Kalam', '40px PopSB', '40px PopXB', '40px AmiriQ'].map(f => document.fonts.load(f)));
+const logo = new Image(); logo.src = 'logo.png'; await logo.decode();
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const eo = x => 1 - Math.pow(1 - clamp(x), 3);
+const ease = x => x < 0 ? 0 : x > 1 ? 1 : x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const lerp = THREE.MathUtils.lerp;
+const B = TL.bounds; // scene starts in video time; B[4] = end card
+const SN = TL.sents;
+
+// ---------------------------------------------------------------- renderer
+const R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+R.setSize(W, H); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFShadowMap;
+R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05; R.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(R.domElement);
+const ov = document.createElement('canvas'); ov.width = W; ov.height = H; document.body.appendChild(ov);
+const g2 = ov.getContext('2d');
+
+const S = new THREE.Scene();
+const FOG0 = new THREE.Color('#aab5bd'), FOG1 = new THREE.Color('#dfe9e6');
+S.fog = new THREE.Fog(FOG0.clone(), 26, 90);
+const cam = new THREE.PerspectiveCamera(40, W / H, 0.1, 400);
+
+// sky dome: overcast -> clearing (uniform uC 0..1)
+const skyU = { uC: { value: 0 } };
+{
+  const m = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, uniforms: skyU,
+    vertexShader: `varying vec3 vp; void main(){ vp = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0);}`,
+    fragmentShader: `uniform float uC; varying vec3 vp;
+      float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453); }
+      float n2(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f);
+        return mix(mix(h2(i),h2(i+vec2(1,0)),f.x), mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x), f.y); }
+      void main(){ float h = clamp(vp.y,0.0,1.0);
+      vec3 grayTop = vec3(0.50,0.55,0.60), grayHor = vec3(0.70,0.74,0.76);
+      vec3 blueTop = vec3(0.42,0.66,0.90), blueHor = vec3(0.90,0.94,0.92);
+      vec3 top = mix(grayTop, blueTop, uC), hor = mix(grayHor, blueHor, uC);
+      vec3 c = mix(hor, top, smoothstep(0.0,0.55,h));
+      vec2 q = vp.xz/(vp.y+0.25)*2.2;
+      float cl = n2(q*1.3)*0.6 + n2(q*3.1)*0.3 + n2(q*7.0)*0.1;
+      float cover = mix(0.95, 0.35, uC);
+      float k = smoothstep(cover-0.35, cover+0.15, cl) * smoothstep(0.02,0.18,h);
+      vec3 cc = mix(vec3(0.58,0.61,0.65), vec3(1.0,1.0,0.98), uC);
+      c = mix(c, cc, k*0.85);
+      vec3 sd = normalize(vec3(0.5,0.35,-0.8));
+      float sun = pow(max(dot(normalize(vp), sd),0.0), 120.0), halo = pow(max(dot(normalize(vp), sd),0.0), 8.0);
+      c += (vec3(1.0,0.95,0.8)*sun*1.3 + vec3(1.0,0.9,0.7)*halo*0.25)*uC;
+      gl_FragColor = vec4(c,1.0); }` });
+  S.add(new THREE.Mesh(new THREE.SphereGeometry(300, 32, 16), m));
+}
+const hemi = new THREE.HemisphereLight('#e6eef2', '#5d6b4a', 1.35); S.add(hemi);
+const sun = new THREE.DirectionalLight('#fff1d6', 0.7); sun.position.set(12, 16, -10);
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.03;
+Object.assign(sun.shadow.camera, { left: -20, right: 20, top: 20, bottom: -20, near: 1, far: 70 });
+sun.target.position.set(-2, 0, -4); S.add(sun, sun.target);
+const fill = new THREE.DirectionalLight('#cfe0ff', 0.5); fill.position.set(-8, 8, 14); S.add(fill);
+
+const mat = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.9, metalness: 0, flatShading: !!o.flat, ...o.extra });
+function mesh(geo, m, x = 0, y = 0, z = 0, parent = S, cast = true) {
+  const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = cast; o.receiveShadow = true; parent.add(o); return o;
+}
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+// ---------------------------------------------------------------- ground, hills
+const groundM = mat('#5f9a4a');
+{
+  const g = new THREE.PlaneGeometry(260, 260, 160, 160); g.rotateX(-Math.PI / 2);
+  const p = g.attributes.position; const col = [];
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), z = p.getZ(i);
+    const far = THREE.MathUtils.smoothstep(Math.hypot(x + 2, z + 4), 18, 45);
+    p.setY(i, (Math.sin(x * 0.09 + 0.7) * 2.2 + Math.cos(z * 0.08 + x * 0.04) * 1.8 + 1.6) * far);
+    // smooth large-scale tint only (no per-vertex noise = no blotches)
+    const v = 0.5 + 0.5 * Math.sin(x * 0.05 + z * 0.04);
+    const c = new THREE.Color('#5f9a4a').lerp(new THREE.Color('#7fb35a'), v * 0.5 + far * 0.3);
+    col.push(c.r, c.g, c.b);
+  }
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  g.computeVertexNormals();
+  groundM.vertexColors = true; groundM.color.set('#ffffff');
+  mesh(g, groundM, 0, 0, 0, S, false);
+  for (let i = 0; i < 9; i++) {
+    const r = 12 + rnd() * 10, h = 8 + rnd() * 8;
+    const m = mesh(new THREE.ConeGeometry(r, h, 7), mat(i % 2 ? '#6f8f6a' : '#7c9a72', { flat: true }), -80 + i * 20 + rnd() * 6, h / 2 - 0.5, -90 - rnd() * 20, S, false);
+    m.rotation.y = rnd() * 3;
+  }
+}
+
+// ---------------------------------------------------------------- saung (hut)
+{
+  const wood = mat('#8a5a35', { flat: true }), wood2 = mat('#6f4528', { flat: true }), thatch = mat('#b9874b', { flat: true }), thatch2 = mat('#a5763e', { flat: true });
+  for (const x of [-1.45, 1.45]) for (const z of [-1.4, 1.4]) mesh(new THREE.CylinderGeometry(0.11, 0.13, 3.9, 7), wood, x, 1.95, z);
+  mesh(new THREE.BoxGeometry(3.3, 0.16, 0.2), wood2, 0, 3.85, 1.4); mesh(new THREE.BoxGeometry(3.3, 0.16, 0.2), wood2, 0, 3.85, -1.4);
+  mesh(new THREE.BoxGeometry(0.2, 0.16, 3.2), wood2, 1.45, 3.85, 0); mesh(new THREE.BoxGeometry(0.2, 0.16, 3.2), wood2, -1.45, 3.85, 0);
+  const r1 = mesh(new THREE.ConeGeometry(3.6, 1.9, 4, 1), thatch, 0, 4.85, 0); r1.rotation.y = Math.PI / 4; r1.scale.set(0.86, 1, 0.82);
+  const r2 = mesh(new THREE.ConeGeometry(3.75, 0.25, 4, 1, true), thatch2, 0, 3.98, 0); r2.rotation.y = Math.PI / 4; r2.scale.set(0.86, 1, 0.82);
+  // bench behind
+  mesh(new THREE.BoxGeometry(2.5, 0.12, 0.6), wood, 0, 0.55, -1.0); for (const x of [-1.05, 1.05]) mesh(new THREE.BoxGeometry(0.12, 0.55, 0.5), wood2, x, 0.27, -1.0);
+}
+
+// ---------------------------------------------------------------- trees
+const trees = [];
+function tree(x, z, s, grow = false) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); S.add(g);
+  mesh(new THREE.CylinderGeometry(0.14 * s, 0.22 * s, 2.2 * s, 7), mat('#6b4a2f', { flat: true }), 0, 1.1 * s, 0, g);
+  const crown = new THREE.Group(); crown.position.y = 2.3 * s; g.add(crown);
+  const greens = ['#3f7d3a', '#4b8c40', '#5a9a46'];
+  for (let k = 0; k < 4; k++) {
+    const r = (0.9 + rnd() * 0.5) * s;
+    mesh(new THREE.IcosahedronGeometry(r, 0), mat(greens[k % 3], { flat: true }), (rnd() - 0.5) * 1.2 * s, (rnd() * 0.8 + (k === 3 ? 0.9 : 0)) * s, (rnd() - 0.5) * 1.2 * s, crown);
+  }
+  const o = { g, crown, ph: rnd() * 6, grow }; trees.push(o); return o;
+}
+[[7.5, -5, 1.3], [10.5, -12, 1.5], [5, -15, 1.2], [-3, -18, 1.4], [14, -3, 1.2], [-15, -16, 1.5], [-20, -5, 1.4], [18, -16, 1.6], [3.8, -8.5, 1.0], [-1.5, -11, 1.1]].forEach(a => tree(...a));
+// young trees in the field that grow on "pepohonan yang rindang"
+const young = [[-2.5, -3.3, 0.95], [2.6, -3.6, 1.0]].map(a => tree(a[0], a[1], a[2], true));
+
+// ---------------------------------------------------------------- field with sprouts (left of the hut)
+const sprouts = [];
+{
+  const soil = mat('#6e4f36', { flat: true });
+  const FX = 0.1, FZ = 6.9;
+  for (let r = 0; r < 4; r++) {
+    const row = mesh(new THREE.BoxGeometry(4.2, 0.22, 0.62), soil, FX, 0.06, FZ - 1.7 + r * 1.12, S, false);
+    for (let c = 0; c < 6; c++) {
+      const g = new THREE.Group(); const x = FX - 1.75 + c * 0.7 + (rnd() - 0.5) * 0.08, z = FZ - 1.7 + r * 1.12;
+      g.position.set(x, 0.16, z); g.rotation.y = rnd() * 6; S.add(g);
+      mesh(new THREE.CylinderGeometry(0.025, 0.035, 0.5, 5), mat('#4f8c3a'), 0, 0.25, 0, g, false);
+      for (const sd of [-1, 1]) { const l = mesh(new THREE.SphereGeometry(0.16, 10, 6), mat('#6dbb4a', { flat: true }), sd * 0.13, 0.48, 0, g, false); l.scale.set(1.2, 0.35, 0.65); l.rotation.z = sd * 0.5; }
+      sprouts.push({ g, d: (r * 6 + c) / 24, ph: rnd() * 6 });
+    }
+  }
+}
+
+// ---------------------------------------------------------------- puddles + ripples
+const ripples = [];
+{
+  const pm = new THREE.MeshStandardMaterial({ color: '#8fa6b5', roughness: 0.15, metalness: 0.2, transparent: true, opacity: 0.85 });
+  [[1.3, 3.3, 0.7], [-1.5, 3.0, 0.55], [3.9, 1.0, 0.8], [-4.2, 0.8, 0.6], [4.4, 7.4, 0.9], [-4.6, 9.0, 0.8]].forEach(([x, z, r]) => {
+    const p = mesh(new THREE.CircleGeometry(r, 28), pm, x, 0.025, z, S, false); p.rotation.x = -Math.PI / 2; p.scale.y = 0.75;
+    for (let k = 0; k < 3; k++) {
+      const rm = new THREE.MeshBasicMaterial({ color: '#e8f1f6', transparent: true, opacity: 0 });
+      const ring = mesh(new THREE.RingGeometry(0.9, 1.0, 24), rm, x + (rnd() - 0.5) * r, 0.03, z + (rnd() - 0.5) * r * 0.6, S, false);
+      ring.rotation.x = -Math.PI / 2; ripples.push({ ring, m: rm, r: r * 0.45, ph: rnd() });
+    }
+  });
+}
+
+// ---------------------------------------------------------------- rain
+const NR = 2600, rainPos = new Float32Array(NR * 6), rainD = [];
+for (let i = 0; i < NR; i++) {
+  let x, z;
+  do { x = -16 + rnd() * 32; z = -20 + rnd() * 32; } while (Math.abs(x) < 2.1 && Math.abs(z) < 2.0);
+  rainD.push({ x, z, ph: rnd() * 14, sp: 13 + rnd() * 5, len: 0.35 + rnd() * 0.25 });
+}
+const rainG = new THREE.BufferGeometry(); rainG.setAttribute('position', new THREE.BufferAttribute(rainPos, 3));
+const rainM = new THREE.LineBasicMaterial({ color: '#dfe8ef', transparent: true, opacity: 0.6, depthWrite: false });
+const rain = new THREE.LineSegments(rainG, rainM); rain.frustumCulled = false; S.add(rain);
+
+// ---------------------------------------------------------------- rainbow
+const bow = [];
+{
+  const cols = ['#e5534b', '#f29a3a', '#f4d03f', '#5fbf5a', '#3f9ad6', '#5a5fc8', '#8a4fc0'];
+  cols.forEach((c, i) => {
+    const m = new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0, depthWrite: false, fog: false });
+    const t = new THREE.Mesh(new THREE.TorusGeometry(46 - i * 0.9, 0.45, 6, 80, Math.PI), m); t.position.set(-6, -4, -95); S.add(t); bow.push(m);
+  });
+}
+// ---------------------------------------------------------------- the signature stickman (3D, ink outline, hatched body)
+const INK = '#2a1f16';
+const inkM = new THREE.MeshBasicMaterial({ color: INK });
+const outlineM = new THREE.MeshBasicMaterial({ color: INK, side: THREE.BackSide });
+const paperM = new THREE.MeshStandardMaterial({ color: '#fbf6ea', roughness: 0.95 });
+const hatchTex = (() => {
+  const c = document.createElement('canvas'); c.width = 256; c.height = 512; const x = c.getContext('2d');
+  x.fillStyle = '#fbf6ea'; x.fillRect(0, 0, 256, 512); x.strokeStyle = 'rgba(42,31,22,0.85)'; x.lineCap = 'round';
+  let s = 3; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let y = 70; y < 470; y += 34) { x.lineWidth = 3.2 + r() * 1.4; x.beginPath(); const a = -10 + r() * 30, b = 266 - r() * 30; x.moveTo(a, y + 6 + r() * 6); x.bezierCurveTo(a + 70, y - 8 + r() * 8, b - 80, y + 10 + r() * 8, b, y - 6 + r() * 6); x.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
+})();
+const bodyM = new THREE.MeshStandardMaterial({ color: '#ffffff', map: hatchTex, roughness: 0.95 });
+function outlined(geo, m, parent, w = 0.035) {
+  const o = new THREE.Mesh(geo, m); o.castShadow = true; o.receiveShadow = true; parent.add(o);
+  const h = new THREE.Mesh(geo, outlineM); h.scale.setScalar(1); h.onBeforeRender = () => {}; o.add(h);
+  // inflate along normals via a cloned geometry
+  const g2 = geo.clone(); const p = g2.attributes.position, n = g2.attributes.normal;
+  for (let i = 0; i < p.count; i++) p.setXYZ(i, p.getX(i) + n.getX(i) * w, p.getY(i) + n.getY(i) * w, p.getZ(i) + n.getZ(i) * w);
+  h.geometry = g2; return o;
+}
+const man = new THREE.Group(); S.add(man);
+const hips = new THREE.Group(); hips.position.y = 1.35; man.add(hips);
+const torso = new THREE.Group(); hips.add(torso);
+outlined(new THREE.CapsuleGeometry(0.32, 0.95, 6, 20), bodyM, torso).position.y = 0.62;
+const headG = new THREE.Group(); headG.position.y = 1.62; torso.add(headG);
+outlined(new THREE.SphereGeometry(0.46, 32, 20), paperM, headG, 0.04);
+const eyes = [];
+for (const ex of [-0.15, 0.15]) { const e = mesh(new THREE.SphereGeometry(0.058, 12, 10), inkM, ex, 0.06, 0.43, headG, false); e.scale.z = 0.5; eyes.push(e); }
+const brow = [];
+for (const ex of [-0.15, 0.15]) { const b = mesh(new THREE.CapsuleGeometry(0.018, 0.1, 2, 6), inkM, ex, 0.2, 0.42, headG, false); b.rotation.z = Math.PI / 2; brow.push(b); }
+const smile = mesh(new THREE.TorusGeometry(0.11, 0.022, 6, 18, Math.PI), inkM, 0, -0.1, 0.43, headG, false); smile.rotation.z = Math.PI;
+const frown = mesh(new THREE.TorusGeometry(0.1, 0.022, 6, 18, Math.PI), inkM, 0, -0.2, 0.43, headG, false);
+const oh = mesh(new THREE.TorusGeometry(0.055, 0.02, 6, 16), inkM, 0, -0.13, 0.44, headG, false);
+// legs
+function limb(len, r) { const g = new THREE.Group(); const m = mesh(new THREE.CapsuleGeometry(r, len, 4, 10), inkM, 0, -len / 2, 0, g); return g; }
+const legs = [-0.14, 0.14].map(x => { const l = limb(1.15, 0.055); l.position.set(x, 0.05, 0); hips.add(l);
+  const foot = outlined(new THREE.SphereGeometry(0.12, 14, 10), paperM, l, 0.025); foot.position.set(0, -1.22, 0.07); foot.scale.set(1.1, 0.55, 1.5); return l; });
+// arms: shoulder -> upper -> elbow -> fore -> mitten
+function arm(side) {
+  const sh = new THREE.Group(); sh.position.set(0.3 * side, 1.02, 0); torso.add(sh);
+  const up = limb(0.5, 0.05); sh.add(up);
+  const el = new THREE.Group(); el.position.y = -0.55; up.add(el);
+  const fo = limb(0.48, 0.05); el.add(fo);
+  const hand = outlined(new THREE.SphereGeometry(0.11, 14, 10), paperM, fo, 0.025); hand.position.y = -0.56; hand.scale.set(0.85, 1.15, 0.7);
+  return { sh, el, side };
+}
+const AR = arm(-1), AL = arm(1);
+// poses: [shoulder x, shoulder z, elbow x, elbow z] (radians). side sign mirrors z.
+const P = {
+  idle: { L: [0.05, 0.18, -0.25, 0], R: [0.05, -0.18, -0.25, 0], head: [0, 0], brow: 0, mouth: 'smile', lean: 0 },
+  think: { L: [-0.15, 0.22, -0.3, 0], R: [-1.25, -0.55, -2.25, 0.35], head: [0.12, 0.13], brow: 0.07, mouth: 'oh', lean: 0.03 },
+  point: { L: [0.05, 0.2, -0.25, 0], R: [-1.5, -0.3, -0.12, 0], head: [-0.1, 0.0], brow: 0.02, mouth: 'smile', lean: -0.02 },
+  shrug: { L: [0.1, 1.05, -0.2, -1.6], R: [0.1, -1.05, -0.2, 1.6], head: [0.05, 0.12], brow: -0.04, mouth: 'frown', lean: 0.02 },
+  pray: { L: [-0.45, 0.35, -1.75, -0.35], R: [-0.45, -0.35, -1.75, 0.35], head: [0.22, 0], brow: 0.0, mouth: 'smile', lean: 0.04 },
+  fieldpoint: { L: [0.05, 0.2, -0.25, 0], R: [-1.15, -0.25, -0.1, 0], head: [0.0, 0.05], brow: 0.03, mouth: 'smile', lean: 0 },
+  thumbs: { L: [0.05, 0.18, -0.25, 0], R: [-1.1, -0.25, -1.4, 0.2], head: [-0.06, 0], brow: 0.04, mouth: 'smile', lean: -0.01 },
+  joy: { L: [-0.65, 0.75, -1.35, -0.25], R: [-0.65, -0.75, -1.35, 0.25], head: [-0.12, 0], brow: 0.05, mouth: 'smile', lean: -0.03 },
+};
+
+function applyPose(a, b, k, t) {
+  const m = (u, v) => u.map((x, i) => lerp(x, v[i], k));
+  for (const [A, key] of [[AR, 'R'], [AL, 'L']]) {
+    const q = m(a[key], b[key]);
+    A.sh.rotation.set(q[0], 0, q[1]); A.el.rotation.set(q[2], 0, q[3]);
+  }
+  const hd = m(a.head, b.head); headG.rotation.set(hd[0] + Math.sin(t * 1.3) * 0.03, Math.sin(t * 0.7) * 0.06, hd[1]);
+  const br = lerp(a.brow, b.brow, k); brow.forEach((x, i) => { x.position.y = 0.2 + br; x.rotation.z = Math.PI / 2 + (i ? -1 : 1) * br * 2; });
+  const mo = k < 0.5 ? a.mouth : b.mouth; smile.visible = mo === 'smile'; oh.visible = mo === 'oh'; frown.visible = mo === 'frown';
+  torso.rotation.x = lerp(a.lean, b.lean, k);
+}
+// pose timeline [time, pose, blend duration]
+const w0 = SN[0].words, s1 = SN[1].words;
+const PT = [
+  [0, 'shrug', 0.01], [w0[5].t - 0.2, 'shrug', 0.01], // shrug on "ngeluh"
+  [SN[1].start - 0.2, 'think', 0.7],
+  [B[1] - 0.4, 'fieldpoint', 0.8], [SN[3].start + 3.0, 'idle', 0.8], [SN[3].words[10].t - 0.2, 'fieldpoint', 0.7],
+  [B[2] + 0.1, 'idle', 0.6], [SN[4].words[2].t - 0.35, 'pray', 0.8], [SN[6].end - 0.2, 'idle', 0.8],
+  [SN[7].start - 0.1, 'idle', 0.3], [SN[7].words[5].t - 0.3, 'thumbs', 0.6], [SN[8].start - 0.2, 'point', 0.6], [B[4] + 0.2, 'joy', 0.7],
+];
+function poseAt(t) {
+  let i = 0; while (i < PT.length - 1 && t >= PT[i + 1][0]) i++;
+  const prev = i > 0 ? PT[i - 1][1] : PT[0][1];
+  const k = ease((t - PT[i][0]) / PT[i][2]);
+  return [P[prev], P[PT[i][1]], k];
+}
+const WALK0 = SN[7].start - 0.6, WALK1 = WALK0 + 2.6;
+function manAt(t) {
+  // yaw: face camera; turn toward field in scene 2 (video scene index 1)
+  const turnA = ease((t - (B[1] - 0.6)) / 1.0), turnB = ease((t - (B[2] - 0.3)) / 0.9);
+  const turnC = ease((t - (B[3] - 0.7)) / 0.9);
+  man.rotation.y = lerp(lerp(lerp(0.12, 0.0, turnA), 0.55, turnB), 0.05, turnC);
+  const [a, b, k] = poseAt(t); applyPose(a, b, k, t);
+  // walk out of the saung in scene 4
+  const wk = clamp((t - WALK0) / (WALK1 - WALK0));
+  const sm = THREE.MathUtils.smootherstep(wk, 0, 1);
+  man.position.z = sm * 2.3; man.position.x = sm * 0.2;
+  const walking = wk > 0 && wk < 1 ? Math.sin(Math.PI * wk) : 0;
+  const ph = (t - WALK0) * 7.5;
+  legs[0].rotation.x = Math.sin(ph) * 0.45 * walking; legs[1].rotation.x = -Math.sin(ph) * 0.45 * walking;
+  const joyBob = PT.at(-1)[0] <= t ? Math.abs(Math.sin((t - PT.at(-1)[0]) * 5)) * 0.05 * k : 0;
+  hips.position.y = 1.35 + Math.sin(t * 2.2) * 0.012 + Math.abs(Math.sin(ph)) * 0.05 * walking + joyBob;
+  torso.scale.y = 1 + Math.sin(t * 2.2) * 0.008;
+  // shrug bounce of shoulders
+  if (t < SN[1].start) torso.position.y = Math.max(0, Math.sin((t - w0[5].t + 0.2) * 6)) * 0.04 * (t > w0[5].t - 0.2 && t < w0[5].t + 0.9 ? 1 : 0);
+  else torso.position.y = 0;
+  const bl = [2.3, 7.4, 11.9, 19.1, 24.9, 30.6, 35.2, 40.0, 43.9].some(x => Math.abs(t - x) < 0.07); eyes.forEach(e => e.scale.y = bl ? 0.15 : 1);
+}
+
+// ---------------------------------------------------------------- camera
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+const KEYS = [ // [t, pos, look]; even index -> hold segment (linear drift), odd -> move
+  [0.0, V(1.0, 2.9, 12.0), V(0.0, 2.55, 0)],
+  [B[1] - 0.55, V(0.75, 2.8, 11.2), V(0.0, 2.5, 0)],
+  [B[1] + 0.9, V(0.9, 3.9, 13.4), V(0.0, 1.9, 2.0)],
+  [SN[3].start - 0.45, V(0.6, 3.75, 12.7), V(0.0, 1.85, 2.0)],
+  [SN[3].start + 0.9, V(0.5, 3.0, 11.4), V(0.0, 3.3, 1.0)],
+  [B[2] - 0.55, V(0.4, 2.95, 11.1), V(0.0, 3.25, 1.0)],
+  [B[2] + 0.75, V(-2.2, 2.3, 8.6), V(0.0, 2.5, 0)],
+  [B[3] - 0.55, V(-1.6, 2.35, 7.5), V(0.0, 2.5, 0)],
+  [B[3] + 0.85, V(1.6, 3.0, 13.8), V(0.4, 3.5, -6)],
+  [B[4] + 3.6, V(1.3, 2.95, 13.0), V(0.4, 3.45, -6)],
+];
+function camAt(t) {
+  let i = 0; while (i < KEYS.length - 2 && t > KEYS[i + 1][0]) i++;
+  const [t0, p0, l0] = KEYS[i], [t1, p1, l1] = KEYS[i + 1];
+  const u = clamp((t - t0) / (t1 - t0));
+  const kk = i % 2 === 0 ? u : THREE.MathUtils.smootherstep(u, 0, 1);
+  cam.position.lerpVectors(p0, p1, kk);
+  cam.lookAt(new THREE.Vector3().lerpVectors(l0, l1, kk));
+}
+
+// ---------------------------------------------------------------- 2D overlay
+const ACC = ['#c8553d', '#2a8c9a', '#d19a2a'];
+function rrect(x, y, w, h, r) { g2.beginPath(); g2.moveTo(x + r, y); g2.arcTo(x + w, y, x + w, y + h, r); g2.arcTo(x + w, y + h, x, y + h, r); g2.arcTo(x, y + h, x, y, r); g2.arcTo(x, y, x + w, y, r); g2.closePath(); }
+const layoutCache = {};
+function layout(si) {
+  if (layoutCache[si]) return layoutCache[si];
+  const words = SN[si].words, maxW = 860; let fs = 76, lines;
+  for (; fs >= 54; fs -= 2) {
+    g2.font = `${fs}px Kalam`; lines = [[]]; let w = 0;
+    for (const wd of words) { const ww = g2.measureText(wd.w + ' ').width; if (w + ww > maxW && lines.at(-1).length) { lines.push([]); w = 0; } lines.at(-1).push({ ...wd, ww }); w += ww; }
+    if (lines.length <= 4) break;
+  }
+  return (layoutCache[si] = { fs, lh: fs * 1.28, lines, h: lines.length * fs * 1.28 });
+}
+function wavy(x0, x1, y, col, frac) {
+  g2.strokeStyle = col; g2.lineWidth = 6; g2.lineCap = 'round'; g2.beginPath();
+  const xe = x0 + (x1 - x0) * frac;
+  for (let x = x0; x <= xe; x += 4) { const yy = y + Math.sin((x - x0) / 14) * 3.5; x === x0 ? g2.moveTo(x, yy) : g2.lineTo(x, yy); }
+  g2.stroke();
+}
+const AYAT = 'وَنَزَّلۡنَا مِنَ ٱلسَّمَآءِ مَآءٗ مُّبَٰرَكٗا فَأَنۢبَتۡنَا بِهِۦ جَنَّـٰتٖ'.replace(/ٞ/g, 'ࣱ');
+function chip(t) {
+  g2.save(); g2.globalAlpha = 1; g2.shadowColor = 'rgba(0,0,0,0.25)'; g2.shadowBlur = 14; g2.shadowOffsetY = 4;
+  g2.drawImage(logo, 50, 66, 104, 104); g2.restore();
+  g2.save(); g2.font = '30px PopSB';
+  const lbl = 'Belajar Sejarah Islam'; const lw = g2.measureText(lbl).width;
+  rrect(170, 94, lw + 44, 50, 25); g2.fillStyle = 'rgba(251,246,234,0.94)'; g2.fill();
+  g2.fillStyle = '#4a3121'; g2.fillText(lbl, 192, 130);
+  g2.font = '28px PopXB'; const tw = g2.measureText('HIKMAH PAGI').width;
+  rrect(W - 60 - tw - 40, 96, tw + 40, 46, 23); g2.fillStyle = '#2f7d5b'; g2.fill();
+  g2.fillStyle = '#fff'; g2.fillText('HIKMAH PAGI', W - 60 - tw - 20, 130); g2.restore();
+}
+function vignette() {
+  const vg = g2.createRadialGradient(W / 2, H * 0.52, H * 0.3, W / 2, H * 0.52, H * 0.8);
+  vg.addColorStop(0, 'rgba(15,25,30,0)'); vg.addColorStop(1, 'rgba(15,25,30,0.38)');
+  g2.fillStyle = vg; g2.fillRect(0, 0, W, H);
+}
+function thumbOverlay() {
+  vignette(); chip(0);
+  const cx = 70, cy = 300, cw = W - 140;
+  g2.save(); g2.shadowColor = 'rgba(0,0,0,0.35)'; g2.shadowBlur = 30; g2.shadowOffsetY = 10;
+  rrect(cx, cy, cw, 520, 40); g2.fillStyle = 'rgba(252,247,236,0.97)'; g2.fill(); g2.restore();
+  g2.save(); g2.textAlign = 'center'; g2.font = '108px PopXB';
+  const L = [[['Hujan turun,', '#2a1f16']], [['kamu ', '#2a1f16'], ['ngeluh', '#c8553d']], [['atau ', '#2a1f16'], ['berdoa?', '#2a8c9a']]];
+  L.forEach((ln, i) => {
+    const tw = ln.reduce((s, [w]) => s + g2.measureText(w).width, 0); let x = W / 2 - tw / 2; g2.textAlign = 'left';
+    ln.forEach(([w, c]) => { g2.fillStyle = c; g2.fillText(w, x, cy + 150 + i * 140); x += g2.measureText(w).width; });
+  });
+  g2.font = '38px PopSB'; const s = 'Hikmah Pagi  •  HR. Bukhari 1032'; const sw = g2.measureText(s).width + 70;
+  rrect(W / 2 - sw / 2, cy + 560, sw, 76, 38); g2.fillStyle = '#2f7d5b'; g2.fill(); g2.fillStyle = '#fff'; g2.textAlign = 'center'; g2.fillText(s, W / 2, cy + 611);
+  g2.restore();
+}
+function drawOverlay(t) {
+  g2.clearRect(0, 0, W, H);
+  if (t < B[0]) { thumbOverlay(); return; }
+  vignette(); chip(t);
+  let si = -1;
+  for (let i = 0; i < SN.length; i++) if (t >= SN[i].start - 0.12) si = i;
+  const cardTop = 230;
+  if (si >= 0 && t < B[4] + 0.1) {
+    const L = layout(si); const pad = 46, cw = 960, ch = L.h + pad * 2 - 10, cx = (W - cw) / 2, cy = cardTop;
+    const st = SN[si].start - 0.12, en = si < SN.length - 1 ? SN[si + 1].start - 0.12 : B[4] + 0.1;
+    const inn = eo((t - st) / 0.28), out = clamp((t - (en - 0.32)) / 0.3);
+    const a = inn * (1 - out);
+    g2.save(); g2.globalAlpha = a; g2.translate(0, (1 - inn) * -30 + out * -20);
+    g2.shadowColor = 'rgba(20,30,35,0.35)'; g2.shadowBlur = 34; g2.shadowOffsetY = 12;
+    rrect(cx, cy, cw, ch, 34); g2.fillStyle = 'rgba(252,247,236,0.96)'; g2.fill(); g2.shadowColor = 'transparent';
+    g2.strokeStyle = 'rgba(74,49,33,0.18)'; g2.lineWidth = 3; rrect(cx + 12, cy + 12, cw - 24, ch - 24, 26); g2.stroke();
+    g2.font = `${L.fs}px Kalam`; g2.textBaseline = 'alphabetic';
+    let ki = 0;
+    L.lines.forEach((ln, li) => {
+      const tw = ln.reduce((s, w) => s + w.ww, 0) - g2.measureText(' ').width;
+      let x = (W - tw) / 2; const y = cy + pad + L.fs * 0.95 + li * L.lh;
+      ln.forEach((w) => {
+        const t0 = w.t; const q = eo((t - t0) / 0.22);
+        const col = w.key ? ACC[(si + ki++) % 3] : '#2a1f16';
+        if (q > 0) {
+          g2.save(); g2.globalAlpha = a * q; g2.fillStyle = col; g2.fillText(w.w, x, y + (1 - q) * 12); g2.restore();
+          if (w.key) { const u = clamp((t - t0 - 0.12) / 0.35); if (u > 0) { g2.save(); g2.globalAlpha = a; wavy(x, x + g2.measureText(w.w).width, y + L.fs * 0.2, col, eo(u)); g2.restore(); } }
+        }
+        x += w.ww;
+      });
+    });
+    g2.restore();
+    const below = cy + ch + 40;
+    // Qur'an card under the translation sentence
+    if (si === 3) {
+      const q = eo((t - (SN[3].start + 0.05)) / 0.45) * (1 - out);
+      if (q > 0) {
+        g2.save(); g2.globalAlpha = q; g2.translate(0, (1 - q) * 30);
+        const ah = 250, ax = 90, aw = W - 180, ay = below + 20;
+        g2.shadowColor = 'rgba(20,30,35,0.35)'; g2.shadowBlur = 30; g2.shadowOffsetY = 10;
+        rrect(ax, ay, aw, ah, 28); g2.fillStyle = 'rgba(255,251,240,0.97)'; g2.fill(); g2.shadowColor = 'transparent';
+        g2.strokeStyle = '#d19a2a'; g2.lineWidth = 5; g2.stroke();
+        g2.font = '30px PopSB'; const lb = 'QS. Qaf : 9'; const lw = g2.measureText(lb).width + 60;
+        rrect(W / 2 - lw / 2, ay - 27, lw, 54, 27); g2.fillStyle = '#2f7d5b'; g2.fill();
+        g2.fillStyle = '#fff'; g2.textAlign = 'center'; g2.fillText(lb, W / 2, ay + 11);
+        g2.direction = 'rtl'; g2.fillStyle = '#2a1f16';
+        let fsA = 64; g2.font = `${fsA}px AmiriQ`;
+        // split into two lines (4 + 4 words)
+        const aw4 = AYAT.split(' '); const l1 = aw4.slice(0, 4).join(' '), l2 = aw4.slice(4).join(' ');
+        while (Math.max(g2.measureText(l1).width, g2.measureText(l2).width) > aw - 80 && fsA > 40) { fsA -= 2; g2.font = `${fsA}px AmiriQ`; }
+        g2.fillText(l1, W / 2, ay + 105); g2.fillText(l2, W / 2, ay + 205);
+        g2.restore();
+      }
+    }
+    // dalil pill after "diriwayatkan Bukhari"
+    if (SN[si].pill) {
+      const t0 = SN[si].end - 2.3; const q = clamp((t - t0) / 0.35) * (1 - out);
+      if (q > 0) {
+        const sp = q < 1 ? 1 + Math.sin(q * Math.PI) * 0.12 : 1;
+        g2.save(); g2.font = '42px PopSB'; const pw = g2.measureText(SN[si].pill).width + 80, ph = 84;
+        g2.translate(W / 2, below + 50); g2.scale(sp * eo(q), sp * eo(q));
+        g2.shadowColor = 'rgba(0,0,0,0.25)'; g2.shadowBlur = 18; g2.shadowOffsetY = 6;
+        rrect(-pw / 2, -ph / 2, pw, ph, 42); g2.fillStyle = '#2f7d5b'; g2.fill(); g2.shadowColor = 'transparent';
+        g2.fillStyle = '#ffffff'; g2.textAlign = 'center'; g2.fillText(SN[si].pill, 0, 15); g2.restore();
+      }
+    }
+  }
+  // comment bubble on "Tulis di komentar"
+  {
+    const t0 = SN[8].words[5].t - 0.1, q = clamp((t - t0) / 0.4), out = clamp((t - (B[4] - 0.2)) / 0.3);
+    if (q > 0 && out < 1) {
+      const sp = (q < 1 ? 1 + Math.sin(q * Math.PI) * 0.15 : 1) * eo(q);
+      g2.save(); g2.globalAlpha = 1 - out; g2.translate(760, 1080 + Math.sin(t * 2.4) * 8); g2.scale(sp, sp);
+      g2.shadowColor = 'rgba(0,0,0,0.25)'; g2.shadowBlur = 18; g2.shadowOffsetY = 6;
+      rrect(-150, -95, 300, 170, 40); g2.fillStyle = '#ffffff'; g2.fill();
+      g2.beginPath(); g2.moveTo(-90, 70); g2.lineTo(-140, 130); g2.lineTo(-30, 72); g2.closePath(); g2.fill(); g2.shadowColor = 'transparent';
+      for (let k = 0; k < 3; k++) { const bq = clamp((t - t0 - 0.3 - k * 0.15) / 0.2); g2.fillStyle = ACC[k]; g2.beginPath(); g2.arc(-70 + k * 70, -10 + Math.sin(t * 6 + k) * 6 * bq, 20 * eo(bq), 0, 7); g2.fill(); }
+      g2.restore();
+    }
+  }
+  // end card
+  if (t > B[4]) {
+    const q = eo((t - B[4]) / 0.5);
+    g2.save(); g2.globalAlpha = q; g2.translate(0, (1 - q) * 40);
+    const cw = 900, chh = 430, cx = (W - cw) / 2, cy = 330;
+    g2.shadowColor = 'rgba(20,30,35,0.35)'; g2.shadowBlur = 34; g2.shadowOffsetY = 12;
+    rrect(cx, cy, cw, chh, 40); g2.fillStyle = 'rgba(252,247,236,0.97)'; g2.fill(); g2.shadowColor = 'transparent';
+    g2.drawImage(logo, W / 2 - 60, cy + 40, 120, 120);
+    g2.textAlign = 'center'; g2.fillStyle = '#2a1f16'; g2.font = '64px Kalam'; g2.fillText('Terima kasih telah menyimak', W / 2, cy + 245);
+    const q2 = eo((t - B[4] - 0.45) / 0.4);
+    g2.globalAlpha = q * q2; g2.font = '40px PopSB'; const s = 'Tulis jawabanmu di komentar'; const sw = g2.measureText(s).width + 70;
+    rrect(W / 2 - sw / 2, cy + 300, sw, 80, 40); g2.fillStyle = '#c8553d'; g2.fill(); g2.fillStyle = '#fff'; g2.fillText(s, W / 2, cy + 354);
+    g2.restore();
+  }
+}
+
+// ---------------------------------------------------------------- frame
+window.renderAt = (t) => {
+  const tt = Math.max(t, B[0] + 1.6); // thumbnail shows the scene as it looks a moment in
+  const T = t < B[0] ? tt : t;
+  camAt(T); manAt(T);
+  // weather: heavy rain -> gentler during the doa -> stops, sun + rainbow in the last scene
+  const rainAmt = 1 - 0.45 * ease((T - (B[2] + 0.5)) / 2.5) - 0.55 * ease((T - (B[3] - 0.4)) / 2.6);
+  const clear = ease((T - (B[3] - 0.6)) / 3.2);
+  skyU.uC.value = clear;
+  S.fog.color.copy(FOG0).lerp(FOG1, clear);
+  sun.intensity = 0.7 + 2.0 * clear; hemi.intensity = 1.35 + 0.25 * clear;
+  R.toneMappingExposure = 1.0 + 0.1 * clear;
+  rainM.opacity = 0.75 * clamp(rainAmt);
+  rain.visible = rainAmt > 0.01;
+  for (let i = 0; i < NR; i++) {
+    const d = rainD[i]; const y = 14 - ((T * d.sp + d.ph * d.sp) % 15);
+    const o = i * 6; rainPos[o] = d.x; rainPos[o + 1] = y; rainPos[o + 2] = d.z;
+    rainPos[o + 3] = d.x + 0.04; rainPos[o + 4] = y + d.len; rainPos[o + 5] = d.z;
+  }
+  rainG.attributes.position.needsUpdate = true;
+  ripples.forEach(r => { const u = (T * 0.9 + r.ph) % 1; r.ring.scale.setScalar(0.05 + u * r.r); r.m.opacity = (1 - u) * 0.6 * clamp(rainAmt); });
+  // sprouts grow in scene 2, then fuller on "Kami tumbuhkan"
+  const grow2 = SN[3].words[10].t - 0.2;
+  sprouts.forEach(s => {
+    const g1 = eo((T - (B[1] + 0.3 + s.d * 1.6)) / 0.9), g2_ = eo((T - (grow2 + s.d * 1.0)) / 0.9);
+    const sc = 0.05 + 0.6 * g1 + 0.35 * g2_;
+    s.g.scale.set(sc, sc, sc); s.g.rotation.z = Math.sin(T * 1.6 + s.ph) * 0.06 * g1;
+  });
+  trees.forEach(tr => {
+    tr.crown.rotation.z = Math.sin(T * 1.2 + tr.ph) * 0.025; tr.crown.rotation.x = Math.cos(T * 0.9 + tr.ph) * 0.02;
+    if (tr.grow) { const k = eo((T - (grow2 + 0.4 + tr.ph * 0.08)) / 1.4); const s = 0.35 + 0.65 * k; tr.g.scale.set(s, s, s); }
+  });
+  bow.forEach((m, i) => m.opacity = 0.42 * ease((T - (B[3] + 0.8 + i * 0.06)) / 2.2));
+  R.render(S, cam); drawOverlay(t); return true;
+};
+window.ready = true;
+</script></body></html>

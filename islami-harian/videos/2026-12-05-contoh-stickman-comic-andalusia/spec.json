@@ -1,0 +1,13 @@
+{
+ "brand": "Belajar Sejarah Islam", "voice": "Orus", "theme": "comic", "show_chars": true, "label": "SERI ANDALUSIA", "music_seed": 2,
+ "thumb": {"headline": "Kota paling *terang* di Eropa, kenapa *runtuh?*", "sub": "Runtuhnya Andalusia  •  Bagian 1", "icon": "people", "tag": "Seri Andalusia"},
+ "scenes": [
+  {"say": ["Kenapa kota paling *terang* di Eropa, bisa *runtuh?*"],
+   "props": [{"icon": "burst", "text": "RUNTUH?!", "x": 770, "y": 1010, "size": 340, "at": "runtuh", "float": false}],
+   "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 330, "y": 1640, "at": 0, "poses": [{"at": "runtuh", "pose": "shock", "face": "shock"}]}]},
+  {"say": ["Bukan karena musuh, tapi karena *perpecahan.* Simak kisahnya."],
+   "props": [{"icon": "burst", "text": "PECAH!", "x": 540, "y": 1000, "size": 340, "at": "perpecahan", "float": false}],
+   "chars": [{"id": "a", "pose": "crossed", "face": "sad", "x": 280, "y": 1640, "at": 0},
+             {"id": "b", "pose": "crossed", "face": "sad", "x": 800, "y": 1640, "at": 0, "flip": true}]}
+ ]
+}

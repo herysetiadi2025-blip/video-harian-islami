@@ -1,0 +1,33 @@
+{
+ "brand": "Belajar Sejarah Islam",
+ "voice": "Bodi",
+ "theme": "comic",
+ "style3d": "comic",
+ "character": "rahman",
+ "show_chars": true,
+ "label": "HIKMAH PAGI",
+ "music_seed": 6,
+ "pillar": "Hikmah Pagi (viral: pemain baru masuk langsung kartu merah)",
+ "thumb": {"headline": "Baru *10 detik*, langsung *kartu merah?*", "sub": "Hikmah Pagi  •  HR. Bukhari 6114", "icon": "burst", "tag": "Hikmah Pagi", "pose": "shock"},
+ "scenes": [
+  {"say": [
+    {"say": "Baru sepuluh detik masuk lapangan, langsung *kartu merah.*", "show": "Baru 10 detik masuk lapangan, langsung *kartu merah.*"},
+    "Videonya viral, banyak yang ketawa."],
+   "props": [{"icon": "burst", "text": "MERAH!", "x": 750, "y": 1150, "size": 340, "at": 0}],
+   "chars": [{"id": "a", "pose": "shock", "face": "sad", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Tapi jujur, kita juga sering begitu.",
+    {"say": "Satu detik *emosi*, hilang semua yang sudah dibangun berbulan-bulan.", "show": "1 detik *emosi*, hilang semua yang sudah dibangun berbulan-bulan."}],
+   "props": [{"icon": "burst", "text": "EMOSI", "x": 750, "y": 1150, "size": 330, "at": 0}],
+   "chars": [{"id": "a", "pose": "think", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": ["Nabi bilang, orang *kuat* itu bukan yang jago bergulat.",
+    {"say": "Tapi yang bisa *menguasai dirinya* saat marah. Diriwayatkan Bukhari, nomor enam ribu seratus empat belas.", "show": "Tapi yang bisa *menguasai dirinya* saat marah. (HR. Bukhari 6114)"}],
+   "props": [{"icon": "hand_heart", "x": 750, "y": 1150, "size": 330, "at": 0}],
+   "chars": [{"id": "a", "pose": "explain", "face": "smile", "x": 290, "y": 1640, "at": 0}]},
+  {"say": [
+    {"say": "Jadi sebelum meledak, tarik napas *sepuluh detik.*", "show": "Jadi sebelum meledak, tarik napas *10 detik.*"},
+    "Kamu paling susah nahan emosi pas apa? Tulis di komentar."],
+   "props": [{"icon": "chat", "x": 750, "y": 1150, "size": 320, "at": 1}],
+   "chars": [{"id": "a", "pose": "thumbs", "face": "happy", "x": 290, "y": 1640, "at": 0}]},
+  {"type": "end", "thanks": "Terima kasih telah menyimak", "cta": "Tulis jawabanmu di komentar"}
+ ]
+}
